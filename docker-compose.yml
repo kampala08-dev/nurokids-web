@@ -11,14 +11,12 @@ services:
     entrypoint: ["sh", "-euc"]
     command:
       - |
+        gagal() { echo "$$1: situs tetap memakai versi terakhir, kalau ada"; [ -d /situs/kini ]; exit $$?; }
         rm -rf /tmp/repo
-        if ! git clone --depth 1 --branch main https://github.com/kampala08-dev/nurokids-web.git /tmp/repo; then
-          if [ -d /situs/kini ]; then echo "Clone gagal: situs tetap memakai versi terakhir"; exit 0; fi
-          echo "Clone gagal dan belum ada versi tersimpan"; exit 1
-        fi
+        timeout 120 git clone --depth 1 --branch main https://github.com/kampala08-dev/nurokids-web.git /tmp/repo || gagal "Clone gagal"
         cd /tmp/repo
         rm -rf /situs/baru /situs/lama && mkdir -p /situs/baru
-        cp -r index.html favicon.ico skrip.js gambar video ikon /situs/baru/
+        cp -r index.html favicon.ico skrip.js gambar video ikon /situs/baru/ || gagal "Salin gagal"
         if [ -d /situs/kini ]; then mv /situs/kini /situs/lama; fi
         mv /situs/baru /situs/kini
         echo "Salin selesai: $$(git log -1 --format='%h %s')"
@@ -62,11 +60,6 @@ services:
         exec nginx -g 'daemon off;'
     volumes:
       - situs:/situs:ro
-    healthcheck:
-      test: ["CMD", "wget", "-qO", "/dev/null", "http://127.0.0.1/"]
-      interval: 30s
-      timeout: 5s
-      retries: 3
     labels:
       - "traefik.enable=true"
       - "traefik.http.routers.nurokids-web.rule=Host(`nurokids.id`) || Host(`www.nurokids.id`)"
