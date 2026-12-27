@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NuroKids Therapy Center, klinik tumbuh kembang anak di Bandar Lampung</title>
+<meta name="description" content="NuroKids Therapy Center adalah klinik tumbuh kembang anak di Bandar Lampung. NuroKids dibangun oleh tim terapis yang sangat berpengalaman, sudah lebih dari 9 tahun menangani anak berkebutuhan khusus.">
+<link rel="canonical" href="https://nurokids.id/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="NuroKids Therapy Center">
+<meta property="og:title" content="NuroKids Therapy Center, klinik tumbuh kembang anak di Bandar Lampung">
+<meta property="og:description" content="NuroKids Therapy Center adalah klinik tumbuh kembang anak di Bandar Lampung. NuroKids dibangun oleh tim terapis yang sangat berpengalaman, sudah lebih dari 9 tahun menangani anak berkebutuhan khusus.">
+<meta property="og:url" content="https://nurokids.id/">
+<meta property="og:image" content="https://nurokids.id/ikon/bagikan.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1A69AF">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="ikon/nurokids-ikon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="ikon/nurokids-ikon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600&amp;family=Plus+Jakarta+Sans:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0;background:#FFFDF8}
+a{color:#17324F;text-underline-offset:.28em}a:hover{color:#1A69AF}
+h1,h2,h3,.besar,.nama{margin:0;font-family:Unbounded,'Trebuchet MS',sans-serif;font-weight:600;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(30px,3.7cqi,54px);line-height:1.12}h2{font-size:clamp(25px,2.75cqi,40px);line-height:1.16}h3{font-size:20px;line-height:1.25}h4{margin:0 0 8px;font-size:18px;line-height:1.3}
+p,ul,ol,dl,dd{margin:0}ul,ol{padding:0;list-style:none}p,li,dd{text-wrap:pretty}
+::selection{background:#17324F;color:#FFD35A}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #17324F;outline-offset:3px}
+.laut a:focus-visible,.laut summary:focus-visible,#atas .pembuka a:focus-visible,.putar:focus-visible{outline-color:#FFD35A}.apung:focus-visible{outline-color:#FFD35A;box-shadow:0 0 0 10px #17324F}
+.dalam{max-width:1360px;box-sizing:border-box;margin-inline:auto;padding-inline:clamp(16px,4cqi,48px)}
+.teks{display:flex;flex-direction:column;align-items:flex-start;gap:16px}.teks>p{max-width:34em}
+.laut{background:#1A69AF;color:#FFFFFF}.laut a{color:#FFFFFF}.laut a:hover{color:#FFD35A}.kuning{background:#FFD35A}.mint{background:#A4E8CE}.langit{background:#8CD0F5}
+
+/* Setiap bidang warna bertepi lengkung dangkal dan menumpang di bidang sebelumnya, seperti kertas yang digunting */
+.bidang{--l:clamp(34px,5cqi,72px);position:relative;margin-top:calc(var(--l)*-1);padding:calc(var(--l) + clamp(30px,3.4cqi,48px)) 0 calc(var(--l) + clamp(44px,3.9cqi,56px));border-radius:50% 50% 0 0/var(--l) var(--l) 0 0}
+.putih{background:#FFFDF8}
+/* Tujuan lompatan menu: judulnya mendarat di bawah lidah logo */
+#tanda,#kontak{padding-top:max(var(--l) + clamp(30px,3.4cqi,48px),96px)}
+
+/* Tombol pil: tulisan dan panah dalam satu kertas */
+.aksi{display:inline-flex;align-items:center;max-width:100%;min-height:58px;box-sizing:border-box;padding:6px 8px 6px 28px;border-radius:29px;background:#FFD35A;line-height:1.25;font-weight:700;text-decoration:none;box-shadow:0 12px 22px -12px rgba(10,34,62,.55);transition:transform .4s cubic-bezier(.16,1,.3,1),background .25s}.aksi,.aksi:hover,.laut .aksi,.laut .aksi:hover{color:#17324F}.aksi:hover{background:#FFDF82;transform:translateY(-2px)}.aksi:active{transform:scale(.98)}
+.bulat{flex:none;display:grid;place-items:center;width:44px;height:44px;margin-left:18px;border-radius:50%;background:#17324F;color:#FFFFFF;transition:transform .4s cubic-bezier(.16,1,.3,1)}.bulat svg{width:19px;height:19px}.aksi:hover .bulat,.tanya:hover .bulat{transform:rotate(45deg)}
+.aksi.biru{background:#17324F}.aksi.biru,.aksi.biru:hover{color:#FFFFFF}.aksi.biru:hover{background:#24486C}.aksi.biru .bulat{background:#FFD35A;color:#17324F}
+
+/* Logo dan menu: dua lidah kertas yang tergantung di tepi atas */
+.kepala{position:sticky;top:0;z-index:5;height:0}
+.bilah{display:flex;align-items:flex-start;justify-content:space-between;gap:20px}
+.lidah{display:block;background:#FFFDF8;border-radius:0 0 28px 28px;box-shadow:0 12px 28px -12px rgba(23,50,79,.45)}
+.lidah.merek{padding:16px 24px 18px}
+.menu{display:flex;align-items:center;gap:2px;height:66px;padding:0 10px;font-size:16px;font-weight:700}.menu a{padding:12px 16px;border-radius:22px;text-decoration:none}.menu a:not(.kontak):hover{background:#DDF1FD}.menu .kontak{margin-left:10px;background:#FFD35A}.menu .kontak:hover{background:#FFDF82;color:#17324F}
+.menu-hp{display:none;position:relative}.menu-hp>summary{display:flex;align-items:center;min-height:58px;box-sizing:border-box;padding:8px 24px 10px;border-radius:0 0 24px 24px;background:#17324F;color:#FFFFFF;font-size:16px;font-weight:700;cursor:pointer;list-style:none;box-shadow:0 12px 28px -12px rgba(23,50,79,.45)}.menu-hp>summary::-webkit-details-marker{display:none}.menu-hp[open]>summary::before{content:"";position:fixed;inset:0;cursor:default}
+
+/* Pembuka: taman kertas. Bukit biru di depan menjadi alas tulisan. */
+#atas{position:relative;isolation:isolate;overflow:clip;min-height:850px;box-sizing:border-box;padding:262px 0 130px;color:#FFFFFF}
+.pembuka{display:flex;flex-direction:column;align-items:flex-start;gap:22px}.pembuka h1{max-width:12.4em}.pembuka p{max-width:min(29em,43cqi);font-size:17px;line-height:1.6}.pembuka .kecil{font-size:16px;line-height:1.5}
+.taman{position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 71.5% 58%,#DCF1FC 0 min(18cqi,262px),transparent calc(min(18cqi,262px) + 1px)),radial-gradient(circle at 71.5% 58%,#B9E3FA 0 min(29cqi,418px),transparent calc(min(29cqi,418px) + 1px)),#8CD0F5}
+.taman img{position:absolute;height:auto}.bukit{position:absolute;border-radius:50%}
+.bukit.jauh{left:34cqi;width:104cqi;top:604px;height:900px;background:#A4E8CE}.bukit.dekat{left:-46cqi;width:126cqi;top:192px;height:2100px;background:#1A69AF}
+.berdua{right:max(5.5cqi,calc(50cqi - 640px));bottom:64px;width:min(44cqi,634px)}.awan.a{left:24cqi;top:92px;width:190px}.awan.b{right:4cqi;top:118px;width:148px}.pohon{right:-1cqi;bottom:206px;width:176px}
+
+/* Keunggulan: kartu bergaris tipis */
+.wadah{position:relative;margin-top:clamp(20px,2.4cqi,34px)}.intip{position:absolute;right:clamp(20px,5cqi,84px);bottom:calc(100% - 3px);width:clamp(120px,15cqi,214px);height:auto}
+.unggulan{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.unggul{display:grid;grid-template-columns:42px minmax(0,1fr);gap:0 14px;align-items:center;align-content:start;padding:24px 24px 26px;border:1.5px solid #86B4DA;border-radius:26px;background:#FFFDF8;transition:border-color .3s,transform .4s cubic-bezier(.16,1,.3,1)}.unggul:hover{border-color:#1A69AF;transform:translateY(-3px)}.unggul>div{display:contents}.unggul>svg{grid-area:1/1;width:42px;height:42px}.unggul h3{grid-area:1/2;font-size:18px;text-wrap:balance}.unggul p,.unggul a{grid-column:1/-1}.unggul p{margin-top:12px;font-size:16px;line-height:1.55}.unggul a{display:inline-block;justify-self:start;margin-top:4px;padding:8px 0;font-size:16px;font-weight:700;line-height:1.35;text-decoration-thickness:2px}
+
+/* Layanan: kartu warna polos, tulisan di atas dan adegannya di bawah */
+#layanan{padding-top:clamp(96px,7.2cqi,104px)}
+.kartu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:clamp(20px,2.4cqi,34px)}
+.layanan{position:relative;display:flex;flex-direction:column;overflow:clip;border-radius:30px;padding:26px 24px 0;transition:transform .5s cubic-bezier(.16,1,.3,1)}.layanan:hover{transform:translateY(-6px)}
+.layanan .adegan{order:9;display:block;width:calc(100% + 48px);height:auto;margin:auto -24px 0;transform-origin:50% 100%;transition:transform .6s cubic-bezier(.16,1,.3,1)}.layanan:hover .adegan{transform:scale(1.03)}
+.layanan p{margin:10px 0 6px;font-size:16px;line-height:1.5}
+.tanya{align-self:flex-start;margin-bottom:12px;padding:10px 0;font-size:16px;line-height:1.35;font-weight:700;text-decoration-thickness:2px}.tanya .bulat{display:none}
+.arah{grid-column:span 2;display:flex}.ke-tanda{position:relative;flex:1;overflow:clip;box-sizing:border-box;min-height:200px;padding:30px 32px;border:1.5px solid #86B4DA;border-radius:30px;background:radial-gradient(80% 190px at 60% 100%,#A4E8CE 99%,transparent) #FFFDF8;color:#1A69AF;text-decoration:none;font:600 clamp(27px,2.9cqi,42px)/1.14 Unbounded,'Trebuchet MS',sans-serif;letter-spacing:-.025em;transition:border-color .3s}.ke-tanda:hover{border-color:#1A69AF;color:#1A69AF}.ke-tanda>span:first-child{display:block;max-width:9em}.ke-tanda .bulat{width:60px;height:60px;margin:22px 0 0;background:#FFD35A;color:#17324F}.ke-tanda .bulat svg{width:26px;height:26px}.ke-tanda:hover .bulat{transform:translateX(8px)}.ke-tanda img{position:absolute;height:auto}.ke-tanda .luncur{right:26px;bottom:26px;width:min(46%,268px)}.ke-tanda .rindang{left:32px;bottom:34px;width:104px}.ke-tanda .rindang.b{left:120px;bottom:52px;width:78px}
+.buka{display:none}
+
+/* Tentang: gerbang melengkung seperti pintu di logo */
+#tentang{margin-top:clamp(36px,3.6cqi,52px)}.gerbang{box-sizing:border-box;padding:clamp(56px,6.2cqi,92px) clamp(20px,6cqi,96px) calc(clamp(34px,5cqi,72px) + clamp(30px,3cqi,44px));border-radius:50% 50% 0 0/clamp(90px,16cqi,230px) clamp(90px,16cqi,230px) 0 0;text-align:center}
+.gerbang>svg{width:clamp(44px,5cqi,72px);height:auto}.nama{max-width:23em;margin:16px auto 0;font-size:clamp(21px,2.45cqi,35px);line-height:1.36}.kata{font-style:normal}
+.sama,.fakta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px clamp(28px,5cqi,72px)}.sama{margin-top:clamp(32px,4cqi,56px);padding-top:clamp(26px,3cqi,42px);border-top:1.5px solid rgba(255,255,255,.4);text-align:left}.sama h2{font-size:clamp(21px,1.95cqi,28px);line-height:1.22}.sama .teks{gap:12px}.sama p{font-size:17px}
+.fakta{margin-top:clamp(24px,2.6cqi,36px);text-align:left;line-height:1.35}.fakta>div{display:grid;grid-template-columns:56px 1fr;gap:0 14px;align-items:center}.fakta svg{grid-row:1/3;width:56px;height:56px}.fakta dt{align-self:end;font-size:16px}.fakta dd{align-self:start;font:600 18px/1.25 Unbounded,'Trebuchet MS',sans-serif;letter-spacing:-.025em}
+
+/* Video */
+.dua-kolom{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:36px clamp(36px,6cqi,90px);align-items:center}
+.bingkai{justify-self:center;width:min(248px,100%);box-sizing:border-box;padding:9px;border-radius:40px;background:#FFFDF8;box-shadow:0 26px 44px -26px rgba(23,50,79,.7);rotate:2deg}.layar{position:relative;aspect-ratio:9/16;overflow:clip;border-radius:32px;background:#17324F}
+.putar{position:absolute;left:50%;top:82.8%;translate:-50% -50%;display:flex;align-items:center;gap:12px;min-height:54px;box-sizing:border-box;padding:10px 24px;border:0;border-radius:27px;background:#FFD35A;color:#17324F;box-shadow:0 8px 24px rgba(23,50,79,.3);font:700 17px/1.2 'Plus Jakarta Sans',Arial,sans-serif;white-space:nowrap;cursor:pointer;transition:transform .3s cubic-bezier(.16,1,.3,1)}.putar:hover{transform:scale(1.04)}
+
+/* Tanda dan alur: bisa dilipat */
+.lipat>summary{display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer;list-style:none}.lipat>summary::-webkit-details-marker{display:none}.lipat>summary .bulat{width:52px;height:52px;background:none;box-shadow:inset 0 0 0 1.5px currentColor;color:inherit}.lipat[open]>summary .bulat svg,.buka[open] .panah{transform:rotate(180deg)}.panah{transition:transform .3s cubic-bezier(.16,1,.3,1)}
+.cek{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:32px;align-items:start;padding-top:26px}
+.pilihan{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}.daftar{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;margin-top:4px}.tanda:last-child{grid-column:1/-1}
+.tanda{display:flex;align-items:center;gap:14px;width:100%;min-height:58px;box-sizing:border-box;padding:12px 18px;border:1.5px solid #86B4DA;border-radius:22px;background:#FFFDF8;color:#17324F;font:500 17px/1.35 'Plus Jakarta Sans',Arial,sans-serif;text-align:left;cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .2s}
+.tanda:hover{background:#E6F5FE}.tanda:active{transform:scale(.985)}.tanda[aria-pressed="true"]{border-color:#1A69AF;background:#1A69AF;color:#FFFFFF}
+.tanda small{display:none;margin-top:4px;color:#FFE9A8;font-size:16px;line-height:1.4}.tanda[aria-pressed="true"] small{display:block}
+.tanda i{flex:none;display:grid;place-items:center;width:28px;height:28px;box-sizing:border-box;border:2px solid #5F8DB4;border-radius:50%}.tanda i svg{width:20px;height:20px;opacity:0;transform:scale(.4);transition:opacity .2s,transform .4s cubic-bezier(.16,1,.3,1)}.tanda[aria-pressed="true"] i{border-color:#FFD35A}.tanda[aria-pressed="true"] i svg{opacity:1;transform:none}
+.hasil{position:sticky;top:96px;box-sizing:border-box;padding:30px;display:flex;flex-direction:column;align-items:flex-start;gap:16px;border-radius:30px}.hasil h3{font-size:23px}.hasil p{font-size:16px;line-height:1.55}.hasil .aksi{background:#17324F;color:#FFFFFF;padding-left:22px}.hasil .aksi:hover{background:#24486C;color:#FFFFFF}.hasil .bulat{background:#FFD35A;color:#17324F;margin-left:14px}
+
+/* Fondasi: balok kertas bertumpuk */
+.piramida{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;font-size:16px;line-height:1.35}
+.balok{box-sizing:border-box;display:flex;flex-direction:column;gap:4px;padding:17px 16px;border:4px solid #FFFDF8;border-radius:22px;background:var(--muka);box-shadow:0 10px 16px -10px rgba(23,50,79,.55)}.balok b{font:600 19px/1.2 Unbounded,'Trebuchet MS',sans-serif;letter-spacing:-.025em}
+.usia{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 48px;margin-top:clamp(32px,3.6cqi,50px);border-top:1.5px solid rgba(23,50,79,.3);padding-top:clamp(26px,3cqi,40px)}.usia h3{font-size:22px}.usia .aksi{font-size:17px}.usia ul{padding-left:20px;list-style:disc;font-size:16px;line-height:1.55}.usia a:hover{color:#17324F}.usia .aksi:hover{color:#FFFFFF}
+
+/* Alur: empat pintu, dari tertutup sampai terbuka */
+#alur h2{font-size:clamp(20px,1.95cqi,28px)}.besar{margin:clamp(16px,1.8cqi,26px) 0 12px;font-size:clamp(27px,3.55cqi,51px);line-height:1.12}
+.tangga{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 24px;margin-top:clamp(18px,2cqi,28px)}.langkah{display:flex;flex-direction:column;gap:14px}.langkah img{display:block;width:auto;height:clamp(180px,16cqi,230px);align-self:flex-start;object-fit:contain;object-position:0 100%}.langkah p{margin-top:6px;font-size:17px;line-height:1.5}
+
+/* Orang tua: gambarnya berdiri di dalam bingkai pintu, seperti di logo */
+#orangtua{overflow:clip;padding-bottom:0}#orangtua .dua-kolom{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:end}#orangtua .teks{padding-bottom:calc(var(--l) + clamp(40px,4.4cqi,64px))}
+.sofa{display:block;box-sizing:border-box;justify-self:center;width:min(100%,510px);height:auto;margin:-52px 0 0;border:10px solid #FFFDF8;border-bottom:0;border-radius:50% 50% 0 0/40% 40% 0 0;box-shadow:0 20px 36px -18px rgba(23,50,79,.5)}
+.catatan{box-sizing:border-box;max-width:34em;margin-top:4px;border:2px dashed #17324F;border-radius:26px;padding:20px 24px;display:flex;flex-direction:column;gap:6px}.catatan b{font:600 17px/1.3 Unbounded,'Trebuchet MS',sans-serif;letter-spacing:-.02em}.catatan span{font-size:16px;line-height:1.5}
+
+/* Penutup: langit, lalu bukit biru berisi alamat */
+#kontak{padding-bottom:0;overflow:clip;background:radial-gradient(circle at 50% 470px,#B9E3FA 0 min(40cqi,500px),transparent calc(min(40cqi,500px) + 1px)),#8CD0F5}
+.ajak{display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}.ajak h2{max-width:14em;font-size:clamp(29px,4.2cqi,60px);line-height:1.12}.ajak img{display:block;width:min(950px,100% + 24px);height:auto;margin:14px -12px -34px}
+.alas{position:relative;padding:clamp(58px,6cqi,88px) 0 clamp(26px,3cqi,40px);border-radius:50% 50% 0 0/clamp(34px,5cqi,72px) clamp(34px,5cqi,72px) 0 0}
+.alamat{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.1fr) minmax(0,1fr);gap:32px clamp(28px,4cqi,60px);align-items:start}
+.cap{display:flex;flex-direction:column;line-height:1.2;font-weight:700}
+.rinci{display:grid;grid-template-columns:minmax(92px,auto) minmax(0,1fr);gap:10px 22px;font-size:17px;line-height:1.5}.rinci dt{font-weight:700;color:#FFE9A8}
+.peta{position:relative;height:190px;overflow:clip;border-radius:26px;background:#2B7AC0}.peta p{position:absolute;left:18px;right:18px;bottom:14px;font-size:15px;line-height:1.4;font-weight:700}
+.hak{display:flex;flex-wrap:wrap;gap:8px 56px;margin-top:clamp(28px,3cqi,40px);border-top:1px solid rgba(255,255,255,.4);padding-top:20px;font-size:15px;line-height:1.6}
+
+/* Tombol yang selalu terlihat */
+.apung,.keatas{pointer-events:auto;display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;box-sizing:border-box;border-radius:26px;box-shadow:0 14px 30px -10px rgba(23,50,79,.5);transition:transform .3s cubic-bezier(.16,1,.3,1)}.apung:hover,.keatas:hover{transform:translateY(-2px)}
+.keatas{width:52px;background:#FFFDF8}.apung,.apung:hover{margin-left:auto;padding:10px 20px;border:2px solid #FFFDF8;background:#17324F;color:#FFFFFF;text-decoration:none}
+
+@container (max-width:1415px){.keatas{display:none}}
+@container (max-width:1179px){.menu a{padding:12px 11px}.kartu,.unggulan{grid-template-columns:repeat(2,minmax(0,1fr))}.cek{grid-template-columns:minmax(0,1fr)}.hasil{position:static}.ke-tanda{min-height:290px}.ke-tanda .rindang{left:38%}.ke-tanda .rindang.b{display:none}}
+@container (max-width:1040px){.alamat{grid-template-columns:repeat(2,minmax(0,1fr))}.cap,.peta{grid-column:1/-1}.usia{grid-template-columns:repeat(2,minmax(0,1fr))}.usia>:first-child{grid-column:1/-1}}
+@container (max-width:900px){.menu{display:none}.menu-hp{display:block}
+#atas{min-height:0;padding:104px 0 0;background:#1A69AF}.pembuka h1{font-size:min(8.6cqi,54px);max-width:none}.pembuka p{max-width:29em}.taman{position:relative;inset:auto;z-index:auto;height:clamp(290px,86cqi,560px);margin-top:20px;overflow:clip;background:radial-gradient(circle at 56% 62%,#DCF1FC 0 33cqi,transparent calc(33cqi + 1px)),radial-gradient(circle at 56% 62%,#B9E3FA 0 50cqi,transparent calc(50cqi + 1px)),#8CD0F5}.taman::before{content:"";position:absolute;inset:-1px 0 auto;height:clamp(24px,6cqi,48px);border-radius:0 0 50% 50%/0 0 100% 100%;background:#1A69AF}
+.bukit.dekat{display:none}.bukit.jauh{left:-20cqi;width:140cqi;top:73%}.berdua{right:auto;left:12cqi;bottom:clamp(26px,7cqi,60px);width:min(74cqi,480px)}.awan.a{left:-5cqi;top:23%;width:22cqi}.awan.b{right:-7cqi;top:15%;width:22cqi}.pohon{right:-6cqi;bottom:21%;width:20cqi}
+.dua-kolom,#orangtua .dua-kolom{grid-template-columns:minmax(0,1fr)}#video .teks{order:-1}.piramida{order:2}#orangtua .teks{padding-bottom:0}.sofa{margin-top:0}
+.tangga{grid-template-columns:repeat(2,minmax(0,1fr))}.sama,.fakta{grid-template-columns:minmax(0,1fr)}}
+@container (max-width:760px){.pilihan,.daftar{grid-template-columns:minmax(0,1fr)}.pilihan{gap:14px}}
+/* Di ponsel kartu tinggal satu baris: .buka menutupi baris itu, dan isi sesudahnya tampil bila dibuka. Kartu layanan yang terbuka memperlihatkan adegannya. */
+@container (max-width:600px){.lidah.merek{padding:12px 16px 13px;border-radius:0 0 22px 22px}.lidah.merek svg{width:126px!important;height:41.7px!important}.intip{display:none}
+.kartu,.unggulan{grid-template-columns:minmax(0,1fr);gap:10px}.unggul{padding:12px 16px}.unggul>svg{width:34px;height:34px}.unggul{grid-template-columns:34px minmax(0,1fr)}
+.layanan{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 14px;align-items:center;padding:8px 16px;border-radius:24px}.layanan:hover,.layanan:hover .adegan,.unggul:hover{transform:none}
+.layanan .adegan{grid-area:1/1;width:66px;height:56px;margin:0 0 0 -8px;object-fit:cover;object-position:var(--muka,20%) 34%;border-radius:18px;transition:none}.layanan:has(.buka[open]){padding-bottom:0}.layanan:has(.buka[open]) .adegan{grid-area:4/1/5/-1;width:calc(100% + 32px);height:auto;margin:0 -16px;border-radius:0}.layanan:has(.buka[open]) h3{grid-column:1/-1}
+.layanan h3{grid-area:1/2}.layanan h3,.unggul h3{padding-right:36px;font-size:17px;line-height:1.3}.layanan:has(.buka[open]) h3{padding-block:18px}
+.buka{display:block;position:relative;grid-area:1/1/2/-1;align-self:stretch;margin:-8px -16px}.unggul .buka{margin:-12px -16px}.buka>summary{position:absolute;inset:0;border-radius:24px;list-style:none;cursor:pointer}.buka>summary:focus-visible{outline-offset:-4px}.buka>summary::-webkit-details-marker{display:none}.panah{position:absolute;right:14px;top:50%;width:28px;height:28px;margin-top:-14px}.buka:not([open])~*{display:none!important}.buka~*{grid-column:1/-1}.layanan .buka~p{grid-row:2;margin:-6px 0 4px}.layanan .buka~a{grid-row:3;justify-self:start;margin-bottom:6px}.unggul .buka~p{margin:10px 0 4px}
+.arah{grid-column:1/-1}.ke-tanda{min-height:0;background:#FFFDF8;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 18px 20px 20px;border-radius:24px;font-size:21px}.ke-tanda img{display:none}.ke-tanda .bulat{width:48px;height:48px;margin:0}
+.usia,.alamat{grid-template-columns:minmax(0,1fr)}.tangga{grid-template-columns:minmax(0,1fr);gap:16px}.langkah{flex-direction:row;align-items:center;gap:18px}.langkah img{flex:none;width:104px;height:122px;object-position:50% 100%}.langkah>div{flex:1}
+.aksi{padding-left:24px}.hasil{padding:24px 20px}.hasil .aksi{font-size:16px}.balok{padding-inline:10px}.balok b{font-size:17px}.lipat>summary .bulat{width:46px;height:46px}.hak{padding-bottom:64px}}
+
+@keyframes hanyut{from{transform:translateX(-14px)}to{transform:translateX(14px)}}
+@keyframes naik{from{transform:translateY(56px)}to{transform:translateY(0)}}
+@keyframes mengintip{from{transform:translateY(46%)}to{transform:translateY(0)}}
+@keyframes menyala{from{opacity:.36}to{opacity:1}}
+@keyframes muncul{from{opacity:0;visibility:hidden}to{opacity:1;visibility:visible}}
+@keyframes hilang{from{opacity:1;visibility:visible}to{opacity:0;visibility:hidden}}
+@supports (animation-timeline:scroll()){.keatas{animation:muncul linear both;animation-timeline:scroll();animation-range:300px 600px}.halaman{timeline-scope:--ajakan,--penutup}.ajakan{view-timeline:--ajakan}.penutup{view-timeline:--penutup}.apung{animation:hilang linear forwards,muncul linear forwards,hilang linear forwards;animation-timeline:--ajakan,--ajakan,--penutup;animation-range:entry 0% entry 35%,exit 0% exit 100%,entry 0% entry 35%}}
+@supports not (animation-timeline:scroll()){@container (max-width:600px){.apung{display:none}}}
+@media (prefers-reduced-motion:no-preference){.awan{animation:hanyut 9s ease-in-out infinite alternate}.awan.b{animation-duration:12s;animation-direction:alternate-reverse}
+@supports (animation-timeline:view()){.balok{animation:naik linear both;animation-timeline:view();animation-range:cover 0px cover 260px}.intip{animation:mengintip linear both;animation-timeline:view();animation-range:cover 0px cover 280px}.kata{animation:menyala linear both;animation-timeline:view();animation-range:cover calc(12% + var(--i)*1.4%) cover calc(20% + var(--i)*1.4%)}@container (min-width:901px){.langkah img{animation:naik linear both;animation-timeline:view();animation-range:entry 0% entry 55%}.langkah:nth-child(2) img{animation-range:entry 8% entry 65%}.langkah:nth-child(3) img{animation-range:entry 16% entry 75%}.langkah:nth-child(4) img{animation-range:entry 24% entry 85%}}}}
+@media (prefers-reduced-motion:reduce){*,*::before{transition:none!important}}
+@container (min-width:901px){#orangtua .teks{align-self:center}}
+@container (min-width:601px){.alamat{grid-template-columns:minmax(0,.62fr) minmax(0,1fr)}.cap{grid-column:auto}}
+@container (min-width:1041px){.rinci{grid-template-columns:auto minmax(0,1fr) auto minmax(0,1fr)}}
+/* Tempat empat baris judul disediakan, supaya halaman tidak melompat saat hurufnya datang belakangan */
+@container (max-width:600px){.pembuka h1{min-height:4.48em}}
+</style>
+<script src="skrip.js" defer></script>
+</head>
+<body>
+<div class="halaman" style="container-type: inline-size; background: #FFFDF8; color: #17324F; font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-size: 18px; line-height: 1.6; overflow: clip">
+
+<header class="kepala">
+<div class="dalam bilah">
+<a class="lidah merek" href="#atas"><svg viewBox="-1 -163.39 800.48 264.62" role="img" aria-label="NuroKids Therapy Center" style="display: block; width: 150px; height: 49.6px"><path d="M23.7 0L23.7 -49C23.7 -66.1 37.6 -80 54.7 -80C71.9 -80 85.7 -66.1 85.7 -49L85.7 0Z" fill="#2E97E0"></path><path d="M403.1 -57.5C403.1 -76.4 387.7 -91.8 368.8 -91.8C349.9 -91.8 334.5 -76.4 334.5 -57.5C334.5 -38.6 349.9 -23.2 368.8 -23.2C387.7 -23.2 403.1 -38.6 403.1 -57.5Z" fill="#FFD35A"></path><path d="M676.9 -49.5C678 -68.2 663.8 -84.3 645 -85.5C626.3 -86.6 610.1 -72.4 609 -53.6C607.9 -34.9 622.1 -18.7 640.9 -17.6C659.6 -16.5 675.7 -30.7 676.9 -49.5Z" fill="#A4E8CE"></path><path d="M9 0C3.9 0 -0.1 -4.2 0 -9.3L2.4 -95.6C2.6 -101.4 8.1 -105.6 13.8 -104L32.3 -99C34.9 -98.4 37.5 -98.6 39.9 -99.7L51.3 -105.1C58 -108.2 65.7 -108.6 72.6 -106.1L83.9 -102.1C95.9 -97.8 104.3 -86.7 105.1 -74L109.1 -9.6C109.5 -4.4 105.3 0 100.2 0L81.7 0L81.7 -49C81.7 -63.9 69.7 -76 54.7 -76C39.8 -76 27.7 -63.9 27.7 -49L27.7 0Z" fill="#17324F"></path><path d="M111.8 -98.2C111.2 -103.9 116 -108.7 121.7 -108.1L134.2 -106.8C138.6 -106.3 142 -102.7 142.3 -98.3L144.9 -48.5C145.4 -37.8 154.6 -29.5 165.4 -30.1C176.1 -30.6 184.4 -39.8 183.8 -50.6L181.1 -101.6C180.9 -105.9 183.8 -109.7 187.9 -110.8L199.7 -113.8C205.2 -115.2 210.6 -111.2 210.9 -105.5L213.7 -37C214.2 -26.3 208.7 -16.2 199.4 -10.8L192.2 -6.6C187.1 -3.6 181.2 -2 175.3 -1.9L155.8 -1.8C144.9 -1.7 134.7 -7.1 128.6 -16.1L123.6 -23.7C120.6 -28.2 118.7 -33.5 118.1 -39Z" fill="#17324F"></path><path d="M233 -3.4C228.2 -3.7 224.4 -7.8 224.6 -12.7L227.4 -97.6C227.6 -104 234.2 -108.1 240 -105.5L256.9 -98.1C260.1 -96.7 263.8 -96.8 266.8 -98.6L276.1 -103.9C282.3 -107.4 289.7 -108.2 296.6 -106.1L302.2 -104.4C306.8 -103 309.5 -98.2 308.2 -93.5L304.5 -79.4C303.4 -75.3 299.5 -72.5 295.3 -72.8L280.7 -73.7C268.5 -74.4 258.1 -65.2 257.4 -53L254.8 -11.1C254.5 -6.2 250.2 -2.4 245.3 -2.7Z" fill="#17324F"></path><path d="M373.1 -1.7C353.3 2 333.5 -7.6 324.1 -25.3L316.8 -39C307.5 -56.4 310.4 -77.9 324 -92.2L332 -100.6C345.5 -114.8 366.6 -118.9 384.4 -110.8L397.7 -104.8C416.1 -96.4 426.8 -77 424.2 -56.9L422.4 -43.1C419.8 -23.4 404.7 -7.5 385.1 -3.9ZM399.1 -57.5C399.1 -74.2 385.5 -87.8 368.8 -87.8C352.1 -87.8 338.5 -74.2 338.5 -57.5C338.5 -40.8 352.1 -27.2 368.8 -27.2C385.5 -27.2 399.1 -40.8 399.1 -57.5Z" fill="#17324F"></path><path d="M443 -2.1C438.1 -2.3 434.3 -6.4 434.4 -11.3L438.6 -142.2C438.8 -146.4 441.9 -150 446.1 -150.7L462.7 -153.6C468.5 -154.7 473.7 -149.9 473.2 -144L468.2 -84.4C467.7 -77.5 476.5 -74.1 480.8 -79.6L496.3 -99.8C498.6 -102.7 502.5 -104 506.1 -102.9L520.5 -98.4C526.6 -96.5 528.8 -89.1 524.9 -84.2L504.1 -58C502.2 -55.7 502 -52.4 503.6 -49.9L526.6 -14C529.9 -8.8 527.1 -1.8 521.1 -0.4L505.6 3.4C501.9 4.3 498 2.7 495.9 -0.6L477.4 -30C473.7 -35.8 464.8 -33.5 464.5 -26.7L463.6 -10C463.3 -5 459.1 -1.2 454.1 -1.5Z" fill="#17324F"></path><path d="M555.1 -2.5C550.3 -2.1 546 -5.7 545.6 -10.6L537.1 -97.1C536.5 -102.9 541.4 -107.7 547.2 -106.9L563.8 -104.8C568.2 -104.2 571.5 -100.6 571.7 -96.2L575 -12.6C575.2 -7.7 571.5 -3.6 566.6 -3.3Z" fill="#17324F"></path><path d="M596.4 -14.8C587 -24.1 583.1 -37.6 586.1 -50.4L592.1 -76.7C595.2 -90 605.2 -100.6 618.2 -104.5L634.6 -109.5C641.5 -111.5 648.9 -110.7 655.1 -107.1L657 -106C662.2 -102.9 668.9 -106.6 669.1 -112.7L670.1 -143.7C670.3 -149.6 676 -153.7 681.6 -152.1L698.9 -147.1C703 -145.9 705.7 -142 705.4 -137.7L696.8 -28C695.6 -12.9 683.9 -0.6 668.8 1.2L638.2 5C626.1 6.5 613.9 2.4 605.2 -6.2ZM672.9 -49.7C673.9 -66.2 661.3 -80.5 644.8 -81.5C628.2 -82.5 614 -69.9 613 -53.4C612 -36.8 624.6 -22.6 641.1 -21.6C657.6 -20.6 671.9 -33.2 672.9 -49.7Z" fill="#17324F"></path><path d="M768.6 -87.2C765.7 -88.6 762.5 -89.2 759.4 -89L744.6 -87.9C741.5 -87.6 738.9 -85.3 738.4 -82.2L738.3 -81.4C737.8 -78 739.9 -74.8 743.2 -73.9L770.5 -66.4C786.3 -62 796.8 -47 795.4 -30.7L795.2 -28.2C793.8 -12.5 781.5 0.1 765.7 1.7L746.4 3.7C740.3 4.4 734.2 3.1 728.9 0.1L713.1 -8.6C708.7 -11 707.1 -16.5 709.6 -20.9L714.6 -29.7C717 -33.9 722.3 -35.5 726.6 -33.2L739.1 -26.7C742 -25.2 745.3 -24.5 748.7 -24.8L763.2 -25.8C766.3 -26 768.9 -28.4 769.3 -31.5L769.5 -32.3C770 -35.7 767.9 -38.9 764.6 -39.8L737.3 -47.3C721.4 -51.6 711 -66.6 712.4 -83L712.6 -85.4C713.9 -101.2 726.3 -113.8 742.1 -115.4L762.1 -117.5C767.7 -118 773.4 -117 778.4 -114.5L793.5 -107.1C797.9 -104.9 799.7 -99.5 797.6 -95.1L792.8 -85.4C790.6 -81 785.3 -79.2 780.8 -81.3Z" fill="#17324F"></path><path d="M555.3 -161.1C557.1 -150.5 566 -142.8 576.7 -142.5C578.6 -142.4 578.9 -138.9 576.9 -138.5C566.4 -136.8 558.7 -127.8 558.4 -117.2C558.3 -115.2 554.7 -114.9 554.4 -116.9C552.7 -127.4 543.7 -135.2 533.1 -135.5C531.1 -135.5 530.8 -139.1 532.8 -139.4C543.3 -141.2 551.1 -150.1 551.4 -160.8C551.4 -162.8 555 -163 555.3 -161.1Z" fill="#FFD35A"></path><path d="M193.1 47.5L200.6 47.5L200.6 52.2C201.9 50.7 203.4 49.4 205.3 48.4C207.6 47.2 210.2 46.6 213.2 46.6C216.7 46.6 219.9 47.5 222.8 49.2C225.6 50.9 227.8 53.2 229.5 56.2C231.1 59.2 231.9 62.5 231.9 66.2C231.9 69.9 231.1 73.2 229.5 76.2C227.8 79.1 225.6 81.5 222.8 83.2C220 84.9 216.8 85.8 213.2 85.8C210.2 85.8 207.6 85.2 205.2 84C203.5 83.1 202.1 82 201 80.6L201 98.8L193.1 98.8L193.1 47.5ZM467.6 83.2C464.7 81.5 462.4 79.1 460.8 76.1C459.2 73.2 458.4 69.8 458.4 66.1C458.4 62.3 459.2 59 460.9 56.1C462.5 53.2 464.7 50.9 467.5 49.2C470.3 47.5 473.4 46.6 476.9 46.6C479.7 46.6 482.2 47.1 484.5 48.1C486.7 49.1 488.6 50.4 490.1 52.1C491.6 53.8 492.8 55.7 493.6 57.9C494.4 60 494.8 62.4 494.8 64.8C494.8 65.4 494.8 66 494.7 66.7C494.7 67.3 494.6 67.9 494.4 68.5L466.5 68.5C466.6 70.1 467 71.5 467.7 72.8C468.6 74.7 469.9 76.2 471.7 77.3C473.4 78.3 475.4 78.9 477.6 78.9C479.9 78.9 481.8 78.4 483.4 77.3C485 76.3 486.2 75 487.2 73.4L493.5 76.5C492.8 78.3 491.7 79.9 490.1 81.3C488.6 82.7 486.7 83.8 484.6 84.6C482.4 85.4 480.1 85.8 477.5 85.8C473.8 85.8 470.5 84.9 467.6 83.2ZM354.6 83.2C351.7 81.5 349.5 79.1 347.8 76.1C346.2 73.2 345.4 69.8 345.4 66.1C345.4 62.3 346.2 59 347.9 56.1C349.5 53.2 351.7 50.9 354.5 49.2C357.3 47.5 360.4 46.6 363.9 46.6C366.7 46.6 369.3 47.1 371.5 48.1C373.7 49.1 375.6 50.4 377.1 52.1C378.6 53.8 379.8 55.7 380.6 57.9C381.4 60 381.8 62.4 381.8 64.8C381.8 65.4 381.8 66 381.7 66.7C381.7 67.3 381.6 67.9 381.5 68.5L353.5 68.5C353.6 70.1 354 71.5 354.7 72.8C355.6 74.7 357 76.2 358.7 77.3C360.4 78.3 362.4 78.9 364.6 78.9C366.9 78.9 368.8 78.4 370.4 77.3C372 76.3 373.3 75 374.2 73.4L380.6 76.5C379.8 78.3 378.7 79.9 377.1 81.3C375.6 82.7 373.7 83.8 371.6 84.6C369.4 85.4 367.1 85.8 364.5 85.8C360.8 85.8 357.5 84.9 354.6 83.2ZM90.6 83.2C87.7 81.5 85.5 79.1 83.9 76.1C82.3 73.2 81.4 69.8 81.4 66.1C81.4 62.3 82.3 59 83.9 56.1C85.6 53.2 87.8 50.9 90.5 49.2C93.3 47.5 96.4 46.6 100 46.6C102.8 46.6 105.3 47.1 107.5 48.1C109.7 49.1 111.6 50.4 113.1 52.1C114.7 53.8 115.8 55.7 116.6 57.9C117.4 60 117.8 62.4 117.8 64.8C117.8 65.4 117.8 66 117.8 66.7C117.7 67.3 117.6 67.9 117.5 68.5L89.6 68.5C89.7 70.1 90.1 71.5 90.7 72.8C91.7 74.7 93 76.2 94.7 77.3C96.5 78.3 98.4 78.9 100.6 78.9C102.9 78.9 104.8 78.4 106.4 77.3C108 76.3 109.3 75 110.2 73.4L116.6 76.5C115.9 78.3 114.7 79.9 113.2 81.3C111.6 82.7 109.8 83.8 107.6 84.6C105.5 85.4 103.1 85.8 100.6 85.8C96.8 85.8 93.5 84.9 90.6 83.2ZM156.8 84.5C154.8 83.6 153.4 82.3 152.3 80.7C151.2 79.1 150.7 77.2 150.7 75.1C150.7 73 151.1 71.2 152 69.6C153 68 154.3 66.6 156.2 65.5C158.1 64.4 160.5 63.6 163.4 63.1L175.3 61.2L175.3 59.7C175.3 57.9 174.6 56.4 173.3 55.2C171.9 54 170.1 53.4 167.8 53.4C165.7 53.4 163.9 54 162.4 55.1C160.8 56.1 159.7 57.5 158.9 59.3L152.4 56C153.1 54.1 154.3 52.5 155.8 51.1C157.4 49.7 159.2 48.6 161.3 47.8C163.4 47 165.7 46.6 168 46.6C171 46.6 173.6 47.2 175.9 48.3C178.2 49.4 180 50.9 181.2 52.9C182.5 54.9 183.1 57.2 183.1 59.7L183.1 85L175.7 85L175.7 80.6C175.1 81.2 174.5 81.8 173.9 82.3C172.5 83.4 171 84.3 169.2 84.9C167.5 85.5 165.6 85.8 163.5 85.8C160.9 85.8 158.7 85.4 156.8 84.5ZM307.6 83.8C304.5 82.5 301.8 80.6 299.5 78.2C297.2 75.8 295.4 73 294.1 69.8C292.8 66.6 292.2 63 292.2 59.1C292.2 55.3 292.8 51.7 294.1 48.5C295.4 45.2 297.1 42.4 299.5 40C301.8 37.6 304.5 35.8 307.6 34.5C310.7 33.2 314.1 32.5 317.8 32.5C321.4 32.5 324.7 33.1 327.6 34.4C330.5 35.6 332.9 37.2 334.9 39.3C336.9 41.3 338.3 43.5 339.2 45.8L331.8 49.3C330.7 46.5 328.9 44.2 326.5 42.5C324.1 40.8 321.2 39.9 317.8 39.9C314.3 39.9 311.3 40.7 308.7 42.3C306 44 304 46.2 302.5 49.1C301.1 51.9 300.4 55.3 300.4 59.1C300.4 63 301.1 66.3 302.5 69.2C304 72.1 306 74.3 308.7 75.9C311.3 77.5 314.3 78.3 317.8 78.3C321.2 78.3 324.1 77.5 326.5 75.8C328.9 74 330.7 71.8 331.8 69L339.2 72.5C338.3 74.8 336.9 77 334.9 79C332.9 81 330.5 82.7 327.6 83.9C324.7 85.2 321.4 85.8 317.8 85.8C314.1 85.8 310.7 85.1 307.6 83.8ZM41.5 32.5L49.4 32.5L49.4 51.5C50.2 50.2 51.3 49.3 52.5 48.5C54.6 47.3 56.9 46.6 59.6 46.6C62.4 46.6 64.8 47.2 67 48.4C69.1 49.6 70.8 51.3 72 53.4C73.2 55.6 73.8 58 73.8 60.7L73.8 85L66 85L66 62.9C66 61 65.6 59.4 64.9 58C64.2 56.7 63.2 55.7 62 55C60.7 54.3 59.3 53.9 57.7 53.9C56.1 53.9 54.7 54.3 53.4 55C52.1 55.7 51.1 56.7 50.4 58.1C49.7 59.4 49.4 61 49.4 62.9L49.4 85L41.5 85L41.5 32.5ZM240.3 100C239.4 99.8 238.6 99.6 237.8 99.3L237.8 92.5C238.4 92.7 239.1 92.8 239.8 92.9C240.6 93 241.4 93.1 242.1 93.1C244.3 93.1 245.9 92.6 246.9 91.7C248 90.7 248.9 89.3 249.8 87.3L250.8 84.9L235.9 47.5L244.3 47.5L254.8 75L265.3 47.5L273.8 47.5L257.2 89.1C256.4 91.3 255.3 93.2 253.9 94.9C252.6 96.6 251.1 97.9 249.3 98.8C247.5 99.8 245.4 100.2 243 100.2C242.1 100.2 241.2 100.1 240.3 100ZM390.3 47.5L397.7 47.5L397.7 52C398.6 50.5 399.8 49.4 401.3 48.5C403.3 47.3 405.7 46.6 408.4 46.6C411.1 46.6 413.6 47.2 415.7 48.4C417.8 49.6 419.5 51.3 420.7 53.4C421.9 55.6 422.5 58 422.5 60.8L422.5 85L414.7 85L414.7 62.9C414.7 61 414.4 59.4 413.7 58C413 56.7 412 55.7 410.7 55C409.5 54.3 408 53.9 406.4 53.9C404.8 53.9 403.4 54.3 402.1 55C400.8 55.7 399.8 56.7 399.1 58.1C398.4 59.4 398.1 61 398.1 62.9L398.1 85L390.3 85L390.3 47.5ZM13.7 40.6L0 40.6L0 33.3L35.4 33.3L35.4 40.6L21.8 40.6L21.8 85L13.7 85L13.7 40.6ZM438.8 82.1C436.6 79.8 435.5 76.7 435.5 72.7L435.5 54.5L428.9 54.5L428.9 47.5L430 47.5C431.7 47.5 433.1 47 434.1 45.9C435 44.9 435.5 43.5 435.5 41.8L435.5 38.9L443.4 38.9L443.4 47.5L451.9 47.5L451.9 54.5L443.4 54.5L443.4 72.4C443.4 73.7 443.6 74.7 444 75.6C444.4 76.6 445.1 77.2 446 77.7C446.9 78.2 448.1 78.5 449.6 78.5C450 78.5 450.4 78.4 450.8 78.4C451.3 78.3 451.7 78.3 452.2 78.2L452.2 85C451.5 85.1 450.8 85.2 450 85.3C449.2 85.3 448.5 85.4 447.9 85.4C444 85.4 441 84.3 438.8 82.1ZM218.3 76.9C220 75.9 221.3 74.4 222.3 72.5C223.3 70.7 223.8 68.5 223.8 66.2C223.8 63.8 223.3 61.7 222.3 59.9C221.3 58 220 56.6 218.3 55.5C216.6 54.4 214.6 53.9 212.4 53.9C210.2 53.9 208.3 54.4 206.5 55.5C204.8 56.6 203.4 58 202.4 59.9C201.5 61.7 201 63.8 201 66.2C201 68.5 201.5 70.7 202.4 72.5C203.4 74.4 204.8 75.9 206.5 76.9C208.3 78 210.2 78.5 212.4 78.5C214.6 78.5 216.6 78 218.3 76.9ZM503.2 47.5L510.7 47.5L510.7 52.3C511.6 50.7 512.7 49.4 514.1 48.6C515.9 47.5 518.1 47 520.7 47L523 47L523 54.1L519.7 54.1C517.2 54.1 515.1 54.9 513.5 56.5C511.9 58.1 511.1 60.4 511.1 63.3L511.1 85L503.2 85L503.2 47.5ZM126.3 47.5L133.8 47.5L133.8 52.3C134.6 50.7 135.7 49.4 137.1 48.6C139 47.5 141.2 47 143.8 47L146.1 47L146.1 54.1L142.8 54.1C140.2 54.1 138.1 54.9 136.5 56.5C134.9 58.1 134.1 60.4 134.1 63.3L134.1 85L126.3 85L126.3 47.5ZM175.3 67.4L164.9 69.2C162.8 69.5 161.3 70.2 160.3 71.1C159.4 72.1 158.9 73.3 158.9 74.8C158.9 76.2 159.4 77.4 160.5 78.3C161.6 79.2 163 79.6 164.7 79.6C166.8 79.6 168.7 79.2 170.3 78.2C171.9 77.3 173.1 76.1 174 74.5C174.9 73 175.3 71.3 175.3 69.4L175.3 67.4ZM353.7 62.2L373.5 62.2C373.5 61.1 373.3 60 372.8 59C372.1 57.2 370.9 55.8 369.4 54.8C367.8 53.7 366 53.2 363.9 53.2C361.8 53.2 360 53.7 358.4 54.8C356.8 55.8 355.5 57.3 354.6 59.2C354.2 60.1 353.9 61.1 353.7 62.2ZM466.7 62.2L486.5 62.2C486.5 61.1 486.2 60 485.8 59C485.1 57.2 483.9 55.8 482.4 54.8C480.8 53.7 479 53.2 476.9 53.2C474.8 53.2 473 53.7 471.4 54.8C469.7 55.8 468.5 57.3 467.6 59.2C467.2 60.1 466.9 61.1 466.7 62.2ZM89.8 62.2L109.6 62.2C109.5 61.1 109.3 60 108.9 59C108.1 57.2 106.9 55.8 105.4 54.8C103.9 53.7 102 53.2 100 53.2C97.9 53.2 96 53.7 94.4 54.8C92.8 55.8 91.5 57.3 90.7 59.2C90.2 60.1 90 61.1 89.8 62.2Z" fill="#17324F"></path></svg></a>
+<nav class="lidah menu" aria-label="Menu utama">
+<a href="#atas">Beranda</a>
+<a href="#layanan">Layanan</a>
+<a href="#tentang">Tentang kami</a>
+<a href="#tanda">Kenali tanda</a>
+<a class="kontak" href="#kontak">Kontak</a>
+</nav>
+<details class="menu-hp"><summary>Menu</summary>
+<nav aria-label="Menu utama" style="position: absolute; right: 0; top: calc(100% + 14px); width: 230px; box-sizing: border-box; padding: 10px 0; display: flex; flex-direction: column; border-radius: 24px; background: #F5FAFE; box-shadow: 0 14px 40px rgba(23, 50, 79, .28); font-size: 17px; line-height: 1.3; font-weight: 700">
+<a href="#atas" style="padding: 13px 20px; text-decoration: none">Beranda</a>
+<a href="#layanan" style="padding: 13px 20px; text-decoration: none">Layanan</a>
+<a href="#tentang" style="padding: 13px 20px; text-decoration: none">Tentang kami</a>
+<a href="#tanda" style="padding: 13px 20px; text-decoration: none">Kenali tanda</a>
+<a href="#kontak" style="padding: 13px 20px; text-decoration: none">Kontak</a>
+</nav></details>
+</div>
+</header>
+
+<main>
+
+<section id="atas">
+<div class="dalam pembuka">
+<h1>Setiap anak membawa cahayanya sendiri.</h1>
+<p><b>NuroKids Therapy Center</b> adalah klinik tumbuh kembang anak di Bandar Lampung. NuroKids dibangun oleh tim terapis yang sangat berpengalaman, sudah lebih dari 9&nbsp;tahun menangani anak berkebutuhan khusus.</p>
+<a class="aksi ajakan" href="https://wa.me/628170217007?text=Halo%20NuroKids%2C%20saya%20ingin%20bertanya%20tentang%20tumbuh%20kembang%20anak%20saya." target="_blank" rel="noopener"><span class="pil">Tanya lewat WhatsApp</span><span class="bulat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8.500 7H17V15.500" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
+<p class="kecil">Tidak perlu tahu dulu apa masalahnya. Ceritakan saja yang Bapak/Ibu lihat.</p>
+</div>
+<div class="taman">
+<img class="awan a" src="gambar/awan.webp" width="552" height="256" alt=""><img class="awan b" src="gambar/awan.webp" width="552" height="256" alt="">
+<div class="bukit jauh"></div><img class="pohon" src="gambar/pohon.webp" width="444" height="580" alt="">
+<div class="bukit dekat"></div>
+<img class="berdua" fetchpriority="high" src="gambar/pembuka.webp" srcset="gambar/pembuka-880.webp 880w, gambar/pembuka.webp 1309w" sizes="(max-width: 900px) min(74vw, 480px), min(44vw, 634px)" width="1309" height="1197" alt="Ilustrasi: seorang anak memeluk bintang besar, ditemani terapis yang berjongkok di sampingnya">
+</div>
+</section>
+
+<section id="keunggulan" class="bidang putih" style="padding-bottom: 0">
+<div class="dalam">
+<h2>Keunggulan NuroKids</h2>
+<div class="wadah"><img class="intip" loading="lazy" src="gambar/intip.webp" width="932" height="528" alt="">
+<ul class="unggulan">
+<li class="unggul"><svg aria-hidden="true" viewBox="0 0 64 64"><path d="M42 42L56 56" stroke="#17324F" stroke-width="9" stroke-linecap="round"></path><circle cx="27" cy="27" r="20" fill="#8CD0F5" stroke="#17324F" stroke-width="7"></circle></svg>
+<div><h3 id="unggul-1">Terapis yang terlatih</h3><details class="buka" name="unggul" open=""><summary aria-labelledby="unggul-1"><svg class="panah" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary></details><p>Terapis kami dibekali pelatihan terstruktur, termasuk cara menganalisa kebutuhan setiap anak.</p></div></li>
+<li class="unggul"><svg aria-hidden="true" viewBox="0 0 64 64"><circle cx="17" cy="17" r="13" fill="#8CD0F5"></circle><path d="M47 4L61 30H33Z" fill="#A4E8CE"></path><rect x="4" y="36" width="26" height="24" rx="6" fill="#FFD35A"></rect><path d="M48 34Q48 48 62 48Q48 48 48 62Q48 48 34 48Q48 48 48 34Z" fill="#17324F"></path><circle cx="48" cy="48" r="5" fill="#17324F"></circle></svg>
+<div><h3 id="unggul-2">Teknik sesuai kebutuhan</h3><details class="buka" name="unggul"><summary aria-labelledby="unggul-2"><svg class="panah" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary></details><p>Teknik terapi kami pilih berdasarkan kebutuhan anak, jadi programnya bisa berbeda untuk setiap anak.</p></div></li>
+<li class="unggul"><svg aria-hidden="true" viewBox="0 0 64 64"><rect x="6" y="34" width="13" height="22" rx="5" fill="#A4E8CE"></rect><rect x="25" y="22" width="13" height="34" rx="5" fill="#8CD0F5"></rect><rect x="44" y="8" width="13" height="48" rx="5" fill="#17324F"></rect></svg>
+<div><h3 id="unggul-3">Berbasis data dan teknologi</h3><details class="buka" name="unggul"><summary aria-labelledby="unggul-3"><svg class="panah" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary></details><p>Setiap pencapaian anak tercatat dan terukur. Bapak/Ibu bisa melihat datanya sendiri, jadi tidak perlu <span style="white-space: nowrap">menebak-nebak</span>.</p></div></li>
+<li class="unggul"><svg aria-hidden="true" viewBox="0 0 64 64"><rect x="5" y="10" width="54" height="48" rx="12" fill="#A4E8CE"></rect><path d="M5 26V22A12 12 0 0 1 17 10H47A12 12 0 0 1 59 22V26Z" fill="#17324F"></path><path d="M19 5V15M45 5V15" stroke="#17324F" stroke-width="6" stroke-linecap="round"></path><path d="M22 42L29 49L43 35" fill="none" stroke="#17324F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<div><h3 id="unggul-4">Rencana yang dievaluasi ulang</h3><details class="buka" name="unggul"><summary aria-labelledby="unggul-4"><svg class="panah" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary></details><p>Rencana terapi setiap anak kami evaluasi ulang setiap 3 dan 6&nbsp;bulan.</p></div></li>
+<li class="unggul"><svg aria-hidden="true" viewBox="0 0 64 64"><path d="M4 30L32 6L60 30V50A8 8 0 0 1 52 58H12A8 8 0 0 1 4 50Z" fill="#8CD0F5"></path><path d="M22 58V42A10 10 0 0 1 42 42V58Z" fill="#FFD35A"></path><path d="M4 30L32 6L60 30" fill="none" stroke="#17324F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<div><h3 id="unggul-5">Kolaborasi dengan orang tua</h3><details class="buka" name="unggul"><summary aria-labelledby="unggul-5"><svg class="panah" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary></details><p>Kami mengajarkan keterampilan terapi kepada Bapak/Ibu, supaya latihannya tetap berlanjut di rumah.</p></div></li>
+<li class="unggul"><svg aria-hidden="true" viewBox="0 0 64 64"><path d="M32 22V4L48 9L32 15" fill="#FFD35A" stroke="#FFD35A" stroke-width="3" stroke-linejoin="round"></path><rect x="3" y="32" width="58" height="27" rx="6" fill="#F5FAFE"></rect><path d="M14 59V34L32 20L50 34V59Z" fill="#17324F"></path><path d="M25 59V48A7 7 0 0 1 39 48V59Z" fill="#FFD35A"></path></svg>
+<div><h3 id="unggul-6">Mendampingi TK dan PAUD</h3><details class="buka" name="unggul"><summary aria-labelledby="unggul-6"><svg class="panah" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary></details><p>Kami mulai dengan edukasi untuk guru, lalu datang ke sekolah saat ada murid yang perlu dibantu.</p><a href="https://wa.me/628170217007?text=Halo%20NuroKids%2C%20saya%20ingin%20membicarakan%20sesi%20edukasi%20untuk%20guru%20di%20sekolah%20kami." target="_blank" rel="noopener">Tanya sesi untuk guru lewat WhatsApp</a></div></li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="layanan">
+<div class="dalam">
+<h2>Enam layanan di NuroKids</h2>
+<ul class="kartu">
+<li class="layanan laut" style="--muka: 78%">
+<img class="adegan" loading="lazy" src="gambar/sensori.webp" width="720" height="560" alt="">
+<h3 id="layanan-1">Sensori integrasi</h3>
+<details class="buka" name="layanan" open=""><summary aria-labelledby="layanan-1"><svg class="panah" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary></details>
+<p>Melatih anak mengolah suara, sentuhan, dan gerak, supaya ia lebih nyaman di rumah dan lebih mudah menyesuaikan diri di sekolah maupun dengan teman-temannya.</p>
+<a class="tanya" href="https://wa.me/628170217007?text=Halo%20NuroKids%2C%20saya%20ingin%20bertanya%20tentang%20sensori%20integrasi%20untuk%20anak%20saya." target="_blank" rel="noopener">Tanya tentang sensori integrasi<span class="bulat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8.500 7H17V15.500" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
+</li>
+<li class="layanan kuning" style="--muka: 82%">
+<img class="adegan" loading="lazy" src="gambar/fisio.webp" width="720" height="560" alt="">
+<h3 id="layanan-2">Fisioterapi</h3>
+<details class="buka" name="layanan"><summary aria-labelledby="layanan-2"><svg class="panah" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary></details>
+<p>Melatih gerak dan postur anak sekaligus menguatkan tubuhnya, dengan program yang disusun sesuai kebutuhan fisiknya.</p>
+<a class="tanya" href="https://wa.me/628170217007?text=Halo%20NuroKids%2C%20saya%20ingin%20bertanya%20tentang%20fisioterapi%20untuk%20anak%20saya." target="_blank" rel="noopener">Tanya tentang fisioterapi<span class="bulat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8.500 7H17V15.500" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
+</li>
+<li class="layanan mint" style="--muka: 82%">
+<img class="adegan" loading="lazy" src="gambar/okupasi.webp" width="720" height="560" alt="">
+<h3 id="layanan-3">Terapi okupasi</h3>
+<details class="buka" name="layanan"><summary aria-labelledby="layanan-3"><svg class="panah" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary></details>
+<p>Melatih koordinasi gerak tangan dan tubuh, supaya anak lebih mandiri dalam kegiatan <span style="white-space: nowrap">sehari-hari</span>, misalnya makan dan berpakaian.</p>
+<a class="tanya" href="https://wa.me/628170217007?text=Halo%20NuroKids%2C%20saya%20ingin%20bertanya%20tentang%20terapi%20okupasi%20untuk%20anak%20saya." target="_blank" rel="noopener">Tanya tentang terapi okupasi<span class="bulat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8.500 7H17V15.500" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
+</li>
+<li class="layanan langit" style="--muka: 88%">
+<img class="adegan" loading="lazy" src="gambar/wicara.webp" width="720" height="560" alt="">
+<h3 id="layanan-4">Terapi wicara</h3>
+<details class="buka" name="layanan"><summary aria-labelledby="layanan-4"><svg class="panah" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary></details>
+<p>Membantu anak yang terlambat bicara atau ucapannya belum jelas, supaya ia lebih mudah menyampaikan maksudnya.</p>
+<a class="tanya" href="https://wa.me/628170217007?text=Halo%20NuroKids%2C%20saya%20ingin%20bertanya%20tentang%20terapi%20wicara%20untuk%20anak%20saya." target="_blank" rel="noopener">Tanya tentang terapi wicara<span class="bulat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8.500 7H17V15.500" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
+</li>
+<li class="layanan kuning" style="--muka: 88%">
+<img class="adegan" loading="lazy" src="gambar/perilaku.webp" width="720" height="560" alt="">
+<h3 id="layanan-5">Terapi perilaku</h3>
+<details class="buka" name="layanan"><summary aria-labelledby="layanan-5"><svg class="panah" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary></details>
+<p>Membangun kebiasaan baik dan kemampuan bergaul selangkah demi selangkah, dengan cara yang cocok untuk tiap anak.</p>
+<a class="tanya" href="https://wa.me/628170217007?text=Halo%20NuroKids%2C%20saya%20ingin%20bertanya%20tentang%20terapi%20perilaku%20untuk%20anak%20saya." target="_blank" rel="noopener">Tanya tentang terapi perilaku<span class="bulat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8.500 7H17V15.500" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
+</li>
+<li class="layanan laut" style="--muka: 92%">
+<img class="adegan" loading="lazy" src="gambar/psikologi.webp" width="720" height="560" alt="">
+<h3 id="layanan-6">Psikologi</h3>
+<details class="buka" name="layanan"><summary aria-labelledby="layanan-6"><svg class="panah" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary></details>
+<p>Psikolog mendampingi anak dalam mengelola emosi dan perilakunya, sekaligus memeriksa keadaannya secara menyeluruh.</p>
+<a class="tanya" href="https://wa.me/628170217007?text=Halo%20NuroKids%2C%20saya%20ingin%20bertanya%20tentang%20psikologi%20untuk%20anak%20saya." target="_blank" rel="noopener">Tanya tentang psikologi<span class="bulat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8.500 7H17V15.500" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
+</li>
+<li class="arah"><a class="ke-tanda" href="#tanda"><span>Kenali tanda pada anak</span><img class="rindang b" loading="lazy" src="gambar/pohon2.webp" width="444" height="580" alt=""><img class="rindang" loading="lazy" src="gambar/pohon.webp" width="444" height="580" alt=""><img class="luncur" loading="lazy" src="gambar/perosotan.webp" width="596" height="552" alt=""><span class="bulat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12H20M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a></li>
+</ul>
+</div>
+</section>
+
+<section id="tentang">
+<div class="dalam">
+<div class="gerbang laut">
+<svg aria-hidden="true" viewBox="0 0 64 64"><path d="M32 3Q37 27 61 32Q37 37 32 61Q27 37 3 32Q27 27 32 3Z" fill="#FFD35A" stroke="#FFFDF8" stroke-width="5" stroke-linejoin="round"></path></svg>
+<p class="nama"><i class="kata" style="--i: 0">Nama</i> <i class="kata" style="--i: 1">kami</i> <i class="kata" style="--i: 2">berasal</i> <i class="kata" style="--i: 3">dari</i> <i class="kata" style="--i: 4">“Nur”</i> <i class="kata" style="--i: 5">yang</i> <i class="kata" style="--i: 6">berarti</i> <i class="kata" style="--i: 7">cahaya,</i> <i class="kata" style="--i: 8">dan</i> <i class="kata" style="--i: 9">“Neuro”</i> <i class="kata" style="--i: 10">yang</i> <i class="kata" style="--i: 11">merujuk</i> <i class="kata" style="--i: 12">pada</i> <i class="kata" style="--i: 13">otak</i> <i class="kata" style="--i: 14">dan</i> <i class="kata" style="--i: 15">saraf.</i></p>
+<div class="sama">
+<div class="teks"><h2>Programnya disusun untuk tiap anak</h2><p>Kami mengamati dan menganalisa kebutuhan setiap anak lebih dulu, baru menyusun program terapinya.</p></div>
+<div class="teks"><h2>Terapis, guru, dan orang tua bekerja sama</h2><p>NuroKids menangani anak secara holistik dengan manajemen klinis, sehingga setiap anak punya rencana dan catatan perkembangan yang tertata.</p></div>
+</div>
+<dl class="fakta">
+<div><svg aria-hidden="true" viewBox="0 0 60 60"><rect width="60" height="60" rx="22" fill="#CDEAFB"></rect><path d="M18 45V28A12 12 0 0 1 42 28V45Z" fill="#FFFFFF"></path><path d="M30 23Q30 33 40 33Q30 33 30 43Q30 33 20 33Q30 33 30 23Z" fill="#17324F"></path></svg><dt>Usia yang kami layani</dt><dd>0–15 tahun</dd></div>
+<div><svg aria-hidden="true" viewBox="0 0 60 60"><rect width="60" height="60" rx="22" fill="#C9F2E1"></rect><circle cx="24" cy="24" r="6.500" fill="#17324F"></circle><circle cx="39" cy="27" r="5" fill="#FFFFFF"></circle><path d="M13 44A11 11 0 0 1 35 44Z" fill="#17324F"></path><path d="M36 44A12 12 0 0 0 33.500 37A8 8 0 0 1 48 44Z" fill="#FFFFFF"></path></svg><dt>Yang menangani anak</dt><dd>Tim terapis dan psikolog</dd></div>
+</dl>
+</div>
+</div>
+</section>
+
+<section id="video" class="bidang langit">
+<div class="dalam dua-kolom">
+<div class="bingkai tegak"><div class="layar">
+<video playsinline src="video/reels-pairing-web.mp4" poster="gambar/reels-pairing-sampul-j2.webp" preload="none" aria-label="Video: Siapa yang Membuka Pintu?" style="display: block; width: 100%; height: 100%; object-fit: cover"></video>
+<button type="button" class="putar" aria-label="Putar video, 53 detik"><svg aria-hidden="true" viewBox="0 0 24 24" style="width: 20px; height: 20px"><path d="M7 4.500V19.500L19.500 12Z" fill="currentColor" stroke="currentColor" stroke-width="3" stroke-linejoin="round"></path></svg>Putar video</button>
+</div></div>
+<div class="teks">
+<h2>Kenapa terapis ikut bermain?</h2>
+<p>Di awal terapi, terapis memang sengaja ikut bermain. Ini yang disebut pairing: anak dibuat nyaman dulu sebelum diajak belajar.</p>
+<p style="font-size: 16px">Cerita Danu di video ini rekaan dan dipadatkan jadi satu sesi. Kenyataannya, tiap anak butuh waktu yang berbeda.</p>
+</div>
+</div>
+</section>
+
+<section id="tanda" class="bidang putih">
+<div class="dalam">
+<details class="lipat" open="">
+<summary><h2>Tanda pada anak usia TK</h2><span class="bulat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></summary>
+<div class="cek">
+<div class="pilihan">
+<p>Anak yang sulit duduk tenang belum tentu malas. Pilih satu atau beberapa tanda yang Bapak/Ibu lihat.</p>
+<p><b>Anak masih 2 atau 3 tahun? <a href="#usia">Lihat daftar untuk usianya</a>, karena anjurannya berbeda.</b></p>
+<div class="daftar">
+<button type="button" class="tanda" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q12 12 23 12Q12 12 12 23Q12 12 1 12Q12 12 12 1Z" fill="#FFD35A" stroke="#FFD35A" stroke-width="2.500" stroke-linejoin="round"></path></svg></i><span>Sulit duduk tenang, terus bergerak<small>Sering perlu dicek: keseimbangan dan kesadaran posisi tubuh, yaitu merasakan di mana tubuhnya berada.</small></span></button>
+<button type="button" class="tanda" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q12 12 23 12Q12 12 12 23Q12 12 1 12Q12 12 12 1Z" fill="#FFD35A" stroke="#FFD35A" stroke-width="2.500" stroke-linejoin="round"></path></svg></i><span>Cepat lelah saat menulis<small>Sering perlu dicek: kesadaran tubuh dan motorik halus, yaitu gerak kecil jari dan tangan.</small></span></button>
+<button type="button" class="tanda" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q12 12 23 12Q12 12 12 23Q12 12 1 12Q12 12 12 1Z" fill="#FFD35A" stroke="#FFD35A" stroke-width="2.500" stroke-linejoin="round"></path></svg></i><span>Menutup telinga saat mendengar suara biasa<small>Sering perlu dicek: cara otak mengolah suara dan sentuhan.</small></span></button>
+<button type="button" class="tanda" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q12 12 23 12Q12 12 12 23Q12 12 1 12Q12 12 12 1Z" fill="#FFD35A" stroke="#FFD35A" stroke-width="2.500" stroke-linejoin="round"></path></svg></i><span>Sulit menyalin, tulisannya naik turun<small>Sering perlu dicek: koordinasi mata dan tangan.</small></span></button>
+<button type="button" class="tanda" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q12 12 23 12Q12 12 12 23Q12 12 1 12Q12 12 12 1Z" fill="#FFD35A" stroke="#FFD35A" stroke-width="2.500" stroke-linejoin="round"></path></svg></i><span>Sering jatuh, sulit melompat atau menangkap bola<small>Sering perlu dicek: keseimbangan dan perencanaan gerak, yaitu menyusun urutan gerakan.</small></span></button>
+<button type="button" class="tanda" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q12 12 23 12Q12 12 12 23Q12 12 1 12Q12 12 12 1Z" fill="#FFD35A" stroke="#FFD35A" stroke-width="2.500" stroke-linejoin="round"></path></svg></i><span>Sulit mengikuti instruksi, kalimatnya masih sangat pendek<small>Sering perlu dicek: pengolahan suara dan bahasa.</small></span></button>
+<button type="button" class="tanda" aria-pressed="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1Q12 12 23 12Q12 12 12 23Q12 12 1 12Q12 12 12 1Z" fill="#FFD35A" stroke="#FFD35A" stroke-width="2.500" stroke-linejoin="round"></path></svg></i><span>Mudah tantrum saat berganti kegiatan<small>Sering perlu dicek: kemampuan mengatur diri terhadap rangsangan, misalnya suara atau keramaian.</small></span></button>
+</div>
+</div>
+<div class="hasil kuning">
+<h3 aria-live="polite">Belum ada tanda yang dipilih</h3>
+<p><b>Pada usia TK, satu tanda saja belum tentu berarti ada gangguan.</b> Bila beberapa tanda muncul terus-menerus, ceritakan kepada kami. Daftar ini bukan diagnosis.</p>
+<a class="aksi" href="https://wa.me/628170217007?text=Halo%20NuroKids%2C%20saya%20ingin%20bertanya%20tentang%20tumbuh%20kembang%20anak%20saya." target="_blank" rel="noopener"><span class="pil">Tanya lewat WhatsApp</span><span class="bulat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8.500 7H17V15.500" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
+</div>
+</div>
+</details>
+</div>
+</section>
+
+<section class="bidang mint fondasi">
+<div class="dalam">
+<div class="dua-kolom">
+<div class="piramida">
+<div class="balok" style="width: 52%; --muka: #1A69AF; color: #FFFFFF"><b>Akademik</b><span>membaca, menulis, berhitung</span></div>
+<div class="balok" style="width: 68%; --muka: #FFFFFF"><b>Persepsi dan motorik</b><span>mata dan tangan, motorik halus, bahasa, perhatian</span></div>
+<div class="balok" style="width: 84%; --muka: #8CD0F5"><b>Sensori-motorik</b><span>postur, dua sisi tubuh, perencanaan gerak</span></div>
+<div class="balok" style="width: 100%; --muka: #FFD35A"><b>Sistem sensori</b><span>sentuhan, gerak dan keseimbangan, kesadaran tubuh, penglihatan, pendengaran</span></div>
+</div>
+<div class="teks">
+<h2>Fondasi belajar dibangun sejak dini</h2>
+<p>Terapis okupasi menggambarkan cara anak belajar seperti piramida. Kemampuan yang dinilai di kelas ada di puncaknya dan bertumpu pada lapisan di bawahnya. Bila lapisan itu belum kuat, menambah latihan membaca dan menulis saja jarang cukup.</p>
+<p>Karena itu, anak yang perlu dibantu sebaiknya dikenali secepatnya.</p>
+<p style="max-width: none; font-size: 14px">Piramida disederhanakan dari Pyramid of Learning (Taylor dan Trott, 1991).</p>
+</div>
+</div>
+<div class="usia">
+<div class="teks" style="gap: 10px">
+<span id="usia" style="position: absolute; margin-top: -130px; scroll-margin-top: 0"></span><h3>Tanda pada anak usia 2 dan 3 tahun</h3>
+<p style="font-size: 16px">Daftar ini dari Kementerian Kesehatan. <b>Bila satu saja terlihat, sebaiknya anak diperiksakan ke tenaga kesehatan.</b></p>
+<p style="font-size: 14px">Sumber: <a href="https://apgpaud.org/wp-content/uploads/2023/02/BUKU-BAGAN-SDIDTK-revisi-22082022.pdf" target="_blank" rel="noopener">Buku Bagan SDIDTK</a>, 2022, hlm.&nbsp;58 dan&nbsp;66.</p>
+<a class="aksi biru" href="https://wa.me/628170217007?text=Halo%20NuroKids%2C%20saya%20ingin%20bertanya%20tentang%20tanda%20yang%20saya%20lihat%20pada%20anak%20saya.%20Usianya%3A%20" target="_blank" rel="noopener" style="align-self: flex-start; margin-top: 8px"><span class="pil">Tanya lewat WhatsApp</span><span class="bulat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8.500 7H17V15.500" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
+</div>
+<div><h4>Sudah genap 2 tahun, tetapi:</h4><ul><li>belum bisa berjalan dengan stabil</li><li>belum bisa mengucapkan kalimat&nbsp;2&nbsp;kata</li><li>belum bisa mengikuti perintah sederhana</li><li>belum bisa meniru tindakan atau perkataan orang lain</li><li>kontak matanya sangat sedikit</li></ul></div>
+<div><h4>Sudah genap 3 tahun, tetapi:</h4><ul><li>sering jatuh atau kesulitan naik tangga</li><li>belum bisa mengucapkan kalimat&nbsp;3&nbsp;kata</li><li>ucapannya sangat tidak jelas atau sering berliur</li><li>jarang bermain pura-pura</li><li>tidak ingin bermain dengan mainan atau anak lain</li><li>tidak memahami instruksi sederhana</li></ul></div>
+</div>
+</div>
+</section>
+
+<section class="bidang laut">
+<div class="dalam">
+<details id="alur" class="lipat" open="">
+<summary><h2>Alur pemeriksaan di NuroKids</h2><span class="bulat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></summary>
+<p class="besar">Observasi. Analisa. Intervensi.</p>
+<p>Mulainya cukup dari pesan WhatsApp, lalu setiap anak menjalani alur yang sama dari skrining sampai evaluasi ulang.</p>
+<ol class="tangga">
+<li class="langkah"><img loading="lazy" src="gambar/pintu1.webp" width="390" height="507" alt=""><div><h3>Skrining</h3><p>Kami mendengarkan cerita Bapak/Ibu dan mengamati anak.</p></div></li>
+<li class="langkah"><img loading="lazy" src="gambar/pintu2.webp" width="390" height="518" alt=""><div><h3>Asesmen awal</h3><p>Kondisi anak dipelajari secara menyeluruh.</p></div></li>
+<li class="langkah"><img loading="lazy" src="gambar/pintu3.webp" width="390" height="521" alt=""><div><h3>Program terapi</h3><p>Anak berlatih di klinik dan juga di rumah.</p></div></li>
+<li class="langkah"><img loading="lazy" src="gambar/pintu4.webp" width="468" height="521" alt=""><div><h3>Evaluasi ulang</h3><p>Setiap 3 dan 6 bulan, bersama Bapak/Ibu.</p></div></li>
+</ol>
+</details>
+</div>
+</section>
+
+<section id="orangtua" class="bidang kuning">
+<div class="dalam dua-kolom">
+<div class="teks">
+<h2>Latihannya berlanjut di rumah</h2>
+<p>Dalam seminggu, waktu anak di klinik hanya sebagian kecil. Selebihnya ia berada di rumah dan di sekolah, jadi Bapak/Ibu kami ajak ikut melatihnya.</p>
+<p>Bapak/Ibu dibekali latihan yang bisa dilakukan di rumah dan cara mengatur rangsangan di sekitar anak. Dengan persetujuan Bapak/Ibu, kami juga berbagi temuan dengan gurunya.</p>
+</div>
+<img class="sofa" loading="lazy" src="gambar/keluarga-buku.webp" width="1120" height="1400" alt="Ilustrasi: ayah dan ibu membaca buku bersama anaknya">
+</div>
+</section>
+
+</main><footer id="kontak" class="bidang">
+<div class="dalam ajak">
+<h2>Ceritakan tentang anak Bapak/Ibu</h2>
+<p>Mulai saja dari apa yang Bapak/Ibu lihat sehari-hari.</p>
+<a class="aksi biru penutup" href="https://wa.me/628170217007?text=Halo%20NuroKids%2C%20saya%20ingin%20bertanya%20tentang%20tumbuh%20kembang%20anak%20saya." target="_blank" rel="noopener"><span class="pil">Tanya lewat WhatsApp</span><span class="bulat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8.500 7H17V15.500" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
+<img loading="lazy" src="gambar/keluarga.webp" width="2026" height="804" alt="Ilustrasi: anak-anak, orang tua, dan terapis NuroKids berdiri berjajar sambil melambaikan tangan">
+</div>
+<div class="alas laut">
+<div class="dalam">
+<div class="alamat">
+<div class="cap"><svg viewBox="-1 -163.39 800.48 264.62" role="img" aria-label="NuroKids Therapy Center" style="display: block; width: min(215px, 100%); height: auto; margin-bottom: 18.6px"><path d="M32.3 0L32.3 -49C32.3 -61.4 42.4 -71.4 54.7 -71.4C67.1 -71.4 77.1 -61.4 77.1 -49L77.1 0Z" fill="#2E97E0"></path><path d="M394.5 -57.5C394.5 -71.7 383 -83.2 368.8 -83.2C354.6 -83.2 343.1 -71.7 343.1 -57.5C343.1 -43.3 354.6 -31.8 368.8 -31.8C383 -31.8 394.5 -43.3 394.5 -57.5Z" fill="#FFD35A"></path><path d="M668.3 -50C669.1 -64 658.5 -76 644.5 -76.9C630.5 -77.7 618.4 -67.1 617.6 -53.1C616.7 -39.1 627.4 -27 641.4 -26.2C655.4 -25.3 667.4 -36 668.3 -50Z" fill="#A4E8CE"></path><path d="M9 0C3.9 0 -0.1 -4.2 0 -9.3L2.4 -95.6C2.6 -101.4 8.1 -105.6 13.8 -104L32.3 -99C34.9 -98.4 37.5 -98.6 39.9 -99.7L51.3 -105.1C58 -108.2 65.7 -108.6 72.6 -106.1L83.9 -102.1C95.9 -97.8 104.3 -86.7 105.1 -74L109.1 -9.6C109.5 -4.4 105.3 0 100.2 0L81.7 0L81.7 -49C81.7 -63.9 69.7 -76 54.7 -76C39.8 -76 27.7 -63.9 27.7 -49L27.7 0Z" fill="#FFFFFF"></path><path d="M111.8 -98.2C111.2 -103.9 116 -108.7 121.7 -108.1L134.2 -106.8C138.6 -106.3 142 -102.7 142.3 -98.3L144.9 -48.5C145.4 -37.8 154.6 -29.5 165.4 -30.1C176.1 -30.6 184.4 -39.8 183.8 -50.6L181.1 -101.6C180.9 -105.9 183.8 -109.7 187.9 -110.8L199.7 -113.8C205.2 -115.2 210.6 -111.2 210.9 -105.5L213.7 -37C214.2 -26.3 208.7 -16.2 199.4 -10.8L192.2 -6.6C187.1 -3.6 181.2 -2 175.3 -1.9L155.8 -1.8C144.9 -1.7 134.7 -7.1 128.6 -16.1L123.6 -23.7C120.6 -28.2 118.7 -33.5 118.1 -39Z" fill="#FFFFFF"></path><path d="M233 -3.4C228.2 -3.7 224.4 -7.8 224.6 -12.7L227.4 -97.6C227.6 -104 234.2 -108.1 240 -105.5L256.9 -98.1C260.1 -96.7 263.8 -96.8 266.8 -98.6L276.1 -103.9C282.3 -107.4 289.7 -108.2 296.6 -106.1L302.2 -104.4C306.8 -103 309.5 -98.2 308.2 -93.5L304.5 -79.4C303.4 -75.3 299.5 -72.5 295.3 -72.8L280.7 -73.7C268.5 -74.4 258.1 -65.2 257.4 -53L254.8 -11.1C254.5 -6.2 250.2 -2.4 245.3 -2.7Z" fill="#FFFFFF"></path><path d="M373.1 -1.7C353.3 2 333.5 -7.6 324.1 -25.3L316.8 -39C307.5 -56.4 310.4 -77.9 324 -92.2L332 -100.6C345.5 -114.8 366.6 -118.9 384.4 -110.8L397.7 -104.8C416.1 -96.4 426.8 -77 424.2 -56.9L422.4 -43.1C419.8 -23.4 404.7 -7.5 385.1 -3.9ZM399.1 -57.5C399.1 -74.2 385.5 -87.8 368.8 -87.8C352.1 -87.8 338.5 -74.2 338.5 -57.5C338.5 -40.8 352.1 -27.2 368.8 -27.2C385.5 -27.2 399.1 -40.8 399.1 -57.5Z" fill="#FFFFFF"></path><path d="M443 -2.1C438.1 -2.3 434.3 -6.4 434.4 -11.3L438.6 -142.2C438.8 -146.4 441.9 -150 446.1 -150.7L462.7 -153.6C468.5 -154.7 473.7 -149.9 473.2 -144L468.2 -84.4C467.7 -77.5 476.5 -74.1 480.8 -79.6L496.3 -99.8C498.6 -102.7 502.5 -104 506.1 -102.9L520.5 -98.4C526.6 -96.5 528.8 -89.1 524.9 -84.2L504.1 -58C502.2 -55.7 502 -52.4 503.6 -49.9L526.6 -14C529.9 -8.8 527.1 -1.8 521.1 -0.4L505.6 3.4C501.9 4.3 498 2.7 495.9 -0.6L477.4 -30C473.7 -35.8 464.8 -33.5 464.5 -26.7L463.6 -10C463.3 -5 459.1 -1.2 454.1 -1.5Z" fill="#FFFFFF"></path><path d="M555.1 -2.5C550.3 -2.1 546 -5.7 545.6 -10.6L537.1 -97.1C536.5 -102.9 541.4 -107.7 547.2 -106.9L563.8 -104.8C568.2 -104.2 571.5 -100.6 571.7 -96.2L575 -12.6C575.2 -7.7 571.5 -3.6 566.6 -3.3Z" fill="#FFFFFF"></path><path d="M596.4 -14.8C587 -24.1 583.1 -37.6 586.1 -50.4L592.1 -76.7C595.2 -90 605.2 -100.6 618.2 -104.5L634.6 -109.5C641.5 -111.5 648.9 -110.7 655.1 -107.1L657 -106C662.2 -102.9 668.9 -106.6 669.1 -112.7L670.1 -143.7C670.3 -149.6 676 -153.7 681.6 -152.1L698.9 -147.1C703 -145.9 705.7 -142 705.4 -137.7L696.8 -28C695.6 -12.9 683.9 -0.6 668.8 1.2L638.2 5C626.1 6.5 613.9 2.4 605.2 -6.2ZM672.9 -49.7C673.9 -66.2 661.3 -80.5 644.8 -81.5C628.2 -82.5 614 -69.9 613 -53.4C612 -36.8 624.6 -22.6 641.1 -21.6C657.6 -20.6 671.9 -33.2 672.9 -49.7Z" fill="#FFFFFF"></path><path d="M768.6 -87.2C765.7 -88.6 762.5 -89.2 759.4 -89L744.6 -87.9C741.5 -87.6 738.9 -85.3 738.4 -82.2L738.3 -81.4C737.8 -78 739.9 -74.8 743.2 -73.9L770.5 -66.4C786.3 -62 796.8 -47 795.4 -30.7L795.2 -28.2C793.8 -12.5 781.5 0.1 765.7 1.7L746.4 3.7C740.3 4.4 734.2 3.1 728.9 0.1L713.1 -8.6C708.7 -11 707.1 -16.5 709.6 -20.9L714.6 -29.7C717 -33.9 722.3 -35.5 726.6 -33.2L739.1 -26.7C742 -25.2 745.3 -24.5 748.7 -24.8L763.2 -25.8C766.3 -26 768.9 -28.4 769.3 -31.5L769.5 -32.3C770 -35.7 767.9 -38.9 764.6 -39.8L737.3 -47.3C721.4 -51.6 711 -66.6 712.4 -83L712.6 -85.4C713.9 -101.2 726.3 -113.8 742.1 -115.4L762.1 -117.5C767.7 -118 773.4 -117 778.4 -114.5L793.5 -107.1C797.9 -104.9 799.7 -99.5 797.6 -95.1L792.8 -85.4C790.6 -81 785.3 -79.2 780.8 -81.3Z" fill="#FFFFFF"></path><path d="M555.3 -161.1C557.1 -150.5 566 -142.8 576.7 -142.5C578.6 -142.4 578.9 -138.9 576.9 -138.5C566.4 -136.8 558.7 -127.8 558.4 -117.2C558.3 -115.2 554.7 -114.9 554.4 -116.9C552.7 -127.4 543.7 -135.2 533.1 -135.5C531.1 -135.5 530.8 -139.1 532.8 -139.4C543.3 -141.2 551.1 -150.1 551.4 -160.8C551.4 -162.8 555 -163 555.3 -161.1Z" fill="#FFD35A"></path><path d="M193.1 47.5L200.6 47.5L200.6 52.2C201.9 50.7 203.4 49.4 205.3 48.4C207.6 47.2 210.2 46.6 213.2 46.6C216.7 46.6 219.9 47.5 222.8 49.2C225.6 50.9 227.8 53.2 229.5 56.2C231.1 59.2 231.9 62.5 231.9 66.2C231.9 69.9 231.1 73.2 229.5 76.2C227.8 79.1 225.6 81.5 222.8 83.2C220 84.9 216.8 85.8 213.2 85.8C210.2 85.8 207.6 85.2 205.2 84C203.5 83.1 202.1 82 201 80.6L201 98.8L193.1 98.8L193.1 47.5ZM467.6 83.2C464.7 81.5 462.4 79.1 460.8 76.1C459.2 73.2 458.4 69.8 458.4 66.1C458.4 62.3 459.2 59 460.9 56.1C462.5 53.2 464.7 50.9 467.5 49.2C470.3 47.5 473.4 46.6 476.9 46.6C479.7 46.6 482.2 47.1 484.5 48.1C486.7 49.1 488.6 50.4 490.1 52.1C491.6 53.8 492.8 55.7 493.6 57.9C494.4 60 494.8 62.4 494.8 64.8C494.8 65.4 494.8 66 494.7 66.7C494.7 67.3 494.6 67.9 494.4 68.5L466.5 68.5C466.6 70.1 467 71.5 467.7 72.8C468.6 74.7 469.9 76.2 471.7 77.3C473.4 78.3 475.4 78.9 477.6 78.9C479.9 78.9 481.8 78.4 483.4 77.3C485 76.3 486.2 75 487.2 73.4L493.5 76.5C492.8 78.3 491.7 79.9 490.1 81.3C488.6 82.7 486.7 83.8 484.6 84.6C482.4 85.4 480.1 85.8 477.5 85.8C473.8 85.8 470.5 84.9 467.6 83.2ZM354.6 83.2C351.7 81.5 349.5 79.1 347.8 76.1C346.2 73.2 345.4 69.8 345.4 66.1C345.4 62.3 346.2 59 347.9 56.1C349.5 53.2 351.7 50.9 354.5 49.2C357.3 47.5 360.4 46.6 363.9 46.6C366.7 46.6 369.3 47.1 371.5 48.1C373.7 49.1 375.6 50.4 377.1 52.1C378.6 53.8 379.8 55.7 380.6 57.9C381.4 60 381.8 62.4 381.8 64.8C381.8 65.4 381.8 66 381.7 66.7C381.7 67.3 381.6 67.9 381.5 68.5L353.5 68.5C353.6 70.1 354 71.5 354.7 72.8C355.6 74.7 357 76.2 358.7 77.3C360.4 78.3 362.4 78.9 364.6 78.9C366.9 78.9 368.8 78.4 370.4 77.3C372 76.3 373.3 75 374.2 73.4L380.6 76.5C379.8 78.3 378.7 79.9 377.1 81.3C375.6 82.7 373.7 83.8 371.6 84.6C369.4 85.4 367.1 85.8 364.5 85.8C360.8 85.8 357.5 84.9 354.6 83.2ZM90.6 83.2C87.7 81.5 85.5 79.1 83.9 76.1C82.3 73.2 81.4 69.8 81.4 66.1C81.4 62.3 82.3 59 83.9 56.1C85.6 53.2 87.8 50.9 90.5 49.2C93.3 47.5 96.4 46.6 100 46.6C102.8 46.6 105.3 47.1 107.5 48.1C109.7 49.1 111.6 50.4 113.1 52.1C114.7 53.8 115.8 55.7 116.6 57.9C117.4 60 117.8 62.4 117.8 64.8C117.8 65.4 117.8 66 117.8 66.7C117.7 67.3 117.6 67.9 117.5 68.5L89.6 68.5C89.7 70.1 90.1 71.5 90.7 72.8C91.7 74.7 93 76.2 94.7 77.3C96.5 78.3 98.4 78.9 100.6 78.9C102.9 78.9 104.8 78.4 106.4 77.3C108 76.3 109.3 75 110.2 73.4L116.6 76.5C115.9 78.3 114.7 79.9 113.2 81.3C111.6 82.7 109.8 83.8 107.6 84.6C105.5 85.4 103.1 85.8 100.6 85.8C96.8 85.8 93.5 84.9 90.6 83.2ZM156.8 84.5C154.8 83.6 153.4 82.3 152.3 80.7C151.2 79.1 150.7 77.2 150.7 75.1C150.7 73 151.1 71.2 152 69.6C153 68 154.3 66.6 156.2 65.5C158.1 64.4 160.5 63.6 163.4 63.1L175.3 61.2L175.3 59.7C175.3 57.9 174.6 56.4 173.3 55.2C171.9 54 170.1 53.4 167.8 53.4C165.7 53.4 163.9 54 162.4 55.1C160.8 56.1 159.7 57.5 158.9 59.3L152.4 56C153.1 54.1 154.3 52.5 155.8 51.1C157.4 49.7 159.2 48.6 161.3 47.8C163.4 47 165.7 46.6 168 46.6C171 46.6 173.6 47.2 175.9 48.3C178.2 49.4 180 50.9 181.2 52.9C182.5 54.9 183.1 57.2 183.1 59.7L183.1 85L175.7 85L175.7 80.6C175.1 81.2 174.5 81.8 173.9 82.3C172.5 83.4 171 84.3 169.2 84.9C167.5 85.5 165.6 85.8 163.5 85.8C160.9 85.8 158.7 85.4 156.8 84.5ZM307.6 83.8C304.5 82.5 301.8 80.6 299.5 78.2C297.2 75.8 295.4 73 294.1 69.8C292.8 66.6 292.2 63 292.2 59.1C292.2 55.3 292.8 51.7 294.1 48.5C295.4 45.2 297.1 42.4 299.5 40C301.8 37.6 304.5 35.8 307.6 34.5C310.7 33.2 314.1 32.5 317.8 32.5C321.4 32.5 324.7 33.1 327.6 34.4C330.5 35.6 332.9 37.2 334.9 39.3C336.9 41.3 338.3 43.5 339.2 45.8L331.8 49.3C330.7 46.5 328.9 44.2 326.5 42.5C324.1 40.8 321.2 39.9 317.8 39.9C314.3 39.9 311.3 40.7 308.7 42.3C306 44 304 46.2 302.5 49.1C301.1 51.9 300.4 55.3 300.4 59.1C300.4 63 301.1 66.3 302.5 69.2C304 72.1 306 74.3 308.7 75.9C311.3 77.5 314.3 78.3 317.8 78.3C321.2 78.3 324.1 77.5 326.5 75.8C328.9 74 330.7 71.8 331.8 69L339.2 72.5C338.3 74.8 336.9 77 334.9 79C332.9 81 330.5 82.7 327.6 83.9C324.7 85.2 321.4 85.8 317.8 85.8C314.1 85.8 310.7 85.1 307.6 83.8ZM41.5 32.5L49.4 32.5L49.4 51.5C50.2 50.2 51.3 49.3 52.5 48.5C54.6 47.3 56.9 46.6 59.6 46.6C62.4 46.6 64.8 47.2 67 48.4C69.1 49.6 70.8 51.3 72 53.4C73.2 55.6 73.8 58 73.8 60.7L73.8 85L66 85L66 62.9C66 61 65.6 59.4 64.9 58C64.2 56.7 63.2 55.7 62 55C60.7 54.3 59.3 53.9 57.7 53.9C56.1 53.9 54.7 54.3 53.4 55C52.1 55.7 51.1 56.7 50.4 58.1C49.7 59.4 49.4 61 49.4 62.9L49.4 85L41.5 85L41.5 32.5ZM240.3 100C239.4 99.8 238.6 99.6 237.8 99.3L237.8 92.5C238.4 92.7 239.1 92.8 239.8 92.9C240.6 93 241.4 93.1 242.1 93.1C244.3 93.1 245.9 92.6 246.9 91.7C248 90.7 248.9 89.3 249.8 87.3L250.8 84.9L235.9 47.5L244.3 47.5L254.8 75L265.3 47.5L273.8 47.5L257.2 89.1C256.4 91.3 255.3 93.2 253.9 94.9C252.6 96.6 251.1 97.9 249.3 98.8C247.5 99.8 245.4 100.2 243 100.2C242.1 100.2 241.2 100.1 240.3 100ZM390.3 47.5L397.7 47.5L397.7 52C398.6 50.5 399.8 49.4 401.3 48.5C403.3 47.3 405.7 46.6 408.4 46.6C411.1 46.6 413.6 47.2 415.7 48.4C417.8 49.6 419.5 51.3 420.7 53.4C421.9 55.6 422.5 58 422.5 60.8L422.5 85L414.7 85L414.7 62.9C414.7 61 414.4 59.4 413.7 58C413 56.7 412 55.7 410.7 55C409.5 54.3 408 53.9 406.4 53.9C404.8 53.9 403.4 54.3 402.1 55C400.8 55.7 399.8 56.7 399.1 58.1C398.4 59.4 398.1 61 398.1 62.9L398.1 85L390.3 85L390.3 47.5ZM13.7 40.6L0 40.6L0 33.3L35.4 33.3L35.4 40.6L21.8 40.6L21.8 85L13.7 85L13.7 40.6ZM438.8 82.1C436.6 79.8 435.5 76.7 435.5 72.7L435.5 54.5L428.9 54.5L428.9 47.5L430 47.5C431.7 47.5 433.1 47 434.1 45.9C435 44.9 435.5 43.5 435.5 41.8L435.5 38.9L443.4 38.9L443.4 47.5L451.9 47.5L451.9 54.5L443.4 54.5L443.4 72.4C443.4 73.7 443.6 74.7 444 75.6C444.4 76.6 445.1 77.2 446 77.7C446.9 78.2 448.1 78.5 449.6 78.5C450 78.5 450.4 78.4 450.8 78.4C451.3 78.3 451.7 78.3 452.2 78.2L452.2 85C451.5 85.1 450.8 85.2 450 85.3C449.2 85.3 448.5 85.4 447.9 85.4C444 85.4 441 84.3 438.8 82.1ZM218.3 76.9C220 75.9 221.3 74.4 222.3 72.5C223.3 70.7 223.8 68.5 223.8 66.2C223.8 63.8 223.3 61.7 222.3 59.9C221.3 58 220 56.6 218.3 55.5C216.6 54.4 214.6 53.9 212.4 53.9C210.2 53.9 208.3 54.4 206.5 55.5C204.8 56.6 203.4 58 202.4 59.9C201.5 61.7 201 63.8 201 66.2C201 68.5 201.5 70.7 202.4 72.5C203.4 74.4 204.8 75.9 206.5 76.9C208.3 78 210.2 78.5 212.4 78.5C214.6 78.5 216.6 78 218.3 76.9ZM503.2 47.5L510.7 47.5L510.7 52.3C511.6 50.7 512.7 49.4 514.1 48.6C515.9 47.5 518.1 47 520.7 47L523 47L523 54.1L519.7 54.1C517.2 54.1 515.1 54.9 513.5 56.5C511.9 58.1 511.1 60.4 511.1 63.3L511.1 85L503.2 85L503.2 47.5ZM126.3 47.5L133.8 47.5L133.8 52.3C134.6 50.7 135.7 49.4 137.1 48.6C139 47.5 141.2 47 143.8 47L146.1 47L146.1 54.1L142.8 54.1C140.2 54.1 138.1 54.9 136.5 56.5C134.9 58.1 134.1 60.4 134.1 63.3L134.1 85L126.3 85L126.3 47.5ZM175.3 67.4L164.9 69.2C162.8 69.5 161.3 70.2 160.3 71.1C159.4 72.1 158.9 73.3 158.9 74.8C158.9 76.2 159.4 77.4 160.5 78.3C161.6 79.2 163 79.6 164.7 79.6C166.8 79.6 168.7 79.2 170.3 78.2C171.9 77.3 173.1 76.1 174 74.5C174.9 73 175.3 71.3 175.3 69.4L175.3 67.4ZM353.7 62.2L373.5 62.2C373.5 61.1 373.3 60 372.8 59C372.1 57.2 370.9 55.8 369.4 54.8C367.8 53.7 366 53.2 363.9 53.2C361.8 53.2 360 53.7 358.4 54.8C356.8 55.8 355.5 57.3 354.6 59.2C354.2 60.1 353.9 61.1 353.7 62.2ZM466.7 62.2L486.5 62.2C486.5 61.1 486.2 60 485.8 59C485.1 57.2 483.9 55.8 482.4 54.8C480.8 53.7 479 53.2 476.9 53.2C474.8 53.2 473 53.7 471.4 54.8C469.7 55.8 468.5 57.3 467.6 59.2C467.2 60.1 466.9 61.1 466.7 62.2ZM89.8 62.2L109.6 62.2C109.5 61.1 109.3 60 108.9 59C108.1 57.2 106.9 55.8 105.4 54.8C103.9 53.7 102 53.2 100 53.2C97.9 53.2 96 53.7 94.4 54.8C92.8 55.8 91.5 57.3 90.7 59.2C90.2 60.1 90 61.1 89.8 62.2Z" fill="#FFFFFF"></path></svg><span style="font-size: 17px; font-weight: 500">Langkah Awal Tumbuh Optimal</span></div>
+<dl class="rinci">
+<dt>Alamat</dt><dd>Coming Soon!</dd>
+<dt>WhatsApp</dt><dd><a href="https://wa.me/628170217007?text=Halo%20NuroKids%2C%20saya%20ingin%20bertanya%20tentang%20tumbuh%20kembang%20anak%20saya." target="_blank" rel="noopener">0817-0217-007</a></dd>
+<dt>Email</dt><dd style="overflow-wrap: anywhere"><a href="mailto:nurokids.cdc@gmail.com">nurokids.cdc@gmail.com</a></dd>
+<dt>Jam buka</dt><dd>Senin–Jumat 08.00–18.00<br>Sabtu 08.00–18.00<br>Minggu dan libur nasional tutup</dd>
+</dl>
+</div>
+<div class="hak">
+<p>© 2026 NuroKids Therapy Center</p>
+<p>Gambar orang di halaman ini adalah ilustrasi yang dibuat dengan bantuan AI.</p>
+</div>
+</div>
+</div>
+</footer>
+
+<div style="position: sticky; bottom: 0; z-index: 4; height: 0">
+<div style="position: absolute; left: clamp(12px, 50cqi - 700px, 48px); right: clamp(16px, 4cqi, 48px); bottom: 20px; display: flex; justify-content: space-between; gap: 12px; pointer-events: none; font-size: 16px; line-height: 1.2; font-weight: 700">
+<a class="keatas" href="#atas" aria-label="Kembali ke atas"><svg aria-hidden="true" viewBox="0 0 24 24" style="width: 22px; height: 22px"><path d="M12 20V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+<a class="apung" href="https://wa.me/628170217007?text=Halo%20NuroKids%2C%20saya%20ingin%20bertanya%20tentang%20tumbuh%20kembang%20anak%20saya." target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" style="width: 22px; height: 22px"><path d="M4 4H20A2 2 0 0 1 22 6V16A2 2 0 0 1 20 18H11L5 22V18H4A2 2 0 0 1 2 16V6A2 2 0 0 1 4 4Z" fill="#FFD35A"></path></svg>Tanya lewat WhatsApp</a>
+</div>
+</div>
+</div>
+</body>
+</html>

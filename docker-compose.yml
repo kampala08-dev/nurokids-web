@@ -1,0 +1,78 @@
+# Situs nurokids.id, project Docker "nurokids-web" di VPS Hostinger. Docker Manager tidak menjalankan `build:`, jadi:
+#   builder -> mengambil repo ini dari GitHub, lalu menyalin berkas situsnya ke volume `situs`
+#   web     -> nginx menyajikan volume itu lewat Traefik (HTTPS Let's Encrypt)
+# Memperbarui situs: push ke cabang main, lalu Restart project.
+# Tanda $ untuk shell dan nginx ditulis $$ karena compose menafsirkan $ sebagai variabel.
+
+services:
+  builder:
+    image: alpine/git:latest
+    restart: "no"
+    entrypoint: ["sh", "-euc"]
+    command:
+      - |
+        rm -rf /tmp/repo
+        if ! git clone --depth 1 --branch main https://github.com/kampala08-dev/nurokids-web.git /tmp/repo; then
+          if [ -d /situs/kini ]; then echo "Clone gagal: situs tetap memakai versi terakhir"; exit 0; fi
+          echo "Clone gagal dan belum ada versi tersimpan"; exit 1
+        fi
+        cd /tmp/repo
+        rm -rf /situs/baru /situs/lama && mkdir -p /situs/baru
+        cp -r index.html favicon.ico skrip.js gambar video ikon /situs/baru/
+        if [ -d /situs/kini ]; then mv /situs/kini /situs/lama; fi
+        mv /situs/baru /situs/kini
+        echo "Salin selesai: $$(git log -1 --format='%h %s')"
+    volumes:
+      - situs:/situs
+
+  web:
+    image: nginx:1.27-alpine
+    restart: unless-stopped
+    depends_on:
+      builder:
+        condition: service_completed_successfully
+    command:
+      - sh
+      - -euc
+      - |
+        cat > /etc/nginx/conf.d/default.conf <<'EOF'
+        server_tokens off;
+        server {
+            listen 80;
+            server_name www.nurokids.id;
+            return 301 https://nurokids.id$$request_uri;
+        }
+        server {
+            listen 80 default_server;
+            root /situs/kini;
+            gzip on;
+            gzip_types application/javascript image/svg+xml;
+            add_header Cache-Control "no-cache" always;
+            add_header Content-Security-Policy "default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" always;
+            add_header Permissions-Policy "camera=(), microphone=(), geolocation=()" always;
+            add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+            add_header Strict-Transport-Security "max-age=31536000" always;
+            add_header X-Content-Type-Options "nosniff" always;
+            add_header X-Frame-Options "DENY" always;
+            location / {
+                try_files $$uri $$uri/ =404;
+            }
+        }
+        EOF
+        exec nginx -g 'daemon off;'
+    volumes:
+      - situs:/situs:ro
+    healthcheck:
+      test: ["CMD", "wget", "-qO", "/dev/null", "http://127.0.0.1/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.nurokids-web.rule=Host(`nurokids.id`) || Host(`www.nurokids.id`)"
+      - "traefik.http.routers.nurokids-web.entrypoints=websecure"
+      - "traefik.http.routers.nurokids-web.tls.certresolver=letsencrypt"
+      - "traefik.http.services.nurokids-web.loadbalancer.server.port=80"
+
+volumes:
+  situs:
