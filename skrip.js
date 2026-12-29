@@ -1,4 +1,4 @@
-// Menu ponsel, kartu lipat, pilihan tanda, dan video di index.html.
+// Menu ponsel, kartu lipat, pilihan tanda, dan video. Dipakai halaman depan dan halaman artikel, yang hanya punya menunya.
 const semua = (pilih) => [...document.querySelectorAll(pilih)];
 
 // Menu ponsel menutup sesudah salah satu tautannya dipilih.
@@ -35,7 +35,7 @@ tanda.forEach((tombol) => tombol.addEventListener('click', () => {
   });
 }));
 
-document.querySelector('.putar').addEventListener('click', (e) => {
+document.querySelector('.putar')?.addEventListener('click', (e) => {
   const video = document.querySelector('#video video');
   video.controls = true;
   video.play();
