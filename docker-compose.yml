@@ -16,7 +16,7 @@ services:
         timeout 120 git clone --depth 1 --branch main https://github.com/kampala08-dev/nurokids-web.git /tmp/repo || gagal "Clone gagal"
         cd /tmp/repo
         rm -rf /situs/baru /situs/lama && mkdir -p /situs/baru
-        cp -r index.html favicon.ico skrip.js gambar video ikon /situs/baru/ || gagal "Salin gagal"
+        cp -r index.html favicon.ico skrip.js robots.txt sitemap.xml gambar video ikon /situs/baru/ || gagal "Salin gagal"
         if [ -d /situs/kini ]; then mv /situs/kini /situs/lama; fi
         mv /situs/baru /situs/kini
         echo "Salin selesai: $$(git log -1 --format='%h %s')"
