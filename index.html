@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NuroKids Therapy Center, klinik tumbuh kembang anak di Bandar Lampung</title>
-<meta name="description" content="Terapi wicara, terapi okupasi, terapi perilaku, sensori integrasi, fisioterapi, dan psikologi untuk anak usia 0–15 tahun di Bandar Lampung. Tanya lewat WhatsApp.">
+<meta name="description" content="Terapi wicara, terapi okupasi, terapi perilaku, sensori integrasi, fisioterapi, psikologi, brain gym, dan pedagogik untuk anak usia 0–15 tahun di Bandar Lampung.">
 <meta name="robots" content="max-image-preview:large">
 <link rel="canonical" href="https://nurokids.id/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="id_ID">
 <meta property="og:site_name" content="NuroKids Therapy Center">
 <meta property="og:title" content="NuroKids Therapy Center, klinik tumbuh kembang anak di Bandar Lampung">
-<meta property="og:description" content="Terapi wicara, terapi okupasi, terapi perilaku, sensori integrasi, fisioterapi, dan psikologi untuk anak usia 0–15 tahun di Bandar Lampung. Tanya lewat WhatsApp.">
+<meta property="og:description" content="Terapi wicara, terapi okupasi, terapi perilaku, sensori integrasi, fisioterapi, psikologi, brain gym, dan pedagogik untuk anak usia 0–15 tahun di Bandar Lampung.">
 <meta property="og:url" content="https://nurokids.id/">
 <meta property="og:image" content="https://nurokids.id/ikon/bagikan.jpg">
 <meta property="og:image:width" content="1200">
@@ -78,6 +78,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #17
 .layanan p{margin:10px 0 6px;font-size:16px;line-height:1.5}
 .tanya{align-self:flex-start;margin-bottom:12px;padding:10px 0;font-size:16px;line-height:1.35;font-weight:700;text-decoration-thickness:2px}.tanya .bulat{display:none}
 .arah{grid-column:span 2;display:flex}.ke-tanda{position:relative;flex:1;overflow:clip;box-sizing:border-box;min-height:200px;padding:30px 32px;border:1.5px solid #86B4DA;border-radius:30px;background:radial-gradient(80% 190px at 60% 100%,#A4E8CE 99%,transparent) #FFFDF8;color:#1A69AF;text-decoration:none;font:600 clamp(27px,2.9cqi,42px)/1.14 Unbounded,'Trebuchet MS',sans-serif;letter-spacing:-.025em;transition:border-color .3s}.ke-tanda:hover{border-color:#1A69AF;color:#1A69AF}.ke-tanda>span:first-child{display:block;max-width:9em}.ke-tanda .bulat{width:60px;height:60px;margin:22px 0 0;background:#FFD35A;color:#17324F}.ke-tanda .bulat svg{width:26px;height:26px}.ke-tanda:hover .bulat{transform:translateX(8px)}.ke-tanda img{position:absolute;height:auto}.ke-tanda .luncur{right:26px;bottom:26px;width:min(46%,268px)}.ke-tanda .rindang{left:32px;bottom:34px;width:104px}.ke-tanda .rindang.b{left:120px;bottom:52px;width:78px}
+/* Mulai 1.180 px delapan kartu layanan mengisi dua baris penuh, jadi ajakan ke daftar tanda naik ke baris judul. Baris ketiga akan membuat halaman melewati batas tinggi bingkai kanvas, 8.000 px. */
+@container (min-width:1180px){.kartu{position:relative}.arah{position:absolute;right:0;bottom:calc(100% + 20px)}.ke-tanda{display:flex;align-items:center;gap:18px;min-height:0;padding:12px 14px 12px 124px;border-radius:26px;background:radial-gradient(70px 40px at 54px 100%,#A4E8CE 99%,transparent) #FFFDF8;font-size:21px}.ke-tanda .bulat{flex:none;width:48px;height:48px;margin:0}.ke-tanda .bulat svg{width:22px;height:22px}.ke-tanda .rindang{display:none}.ke-tanda .luncur{left:22px;right:auto;bottom:6px;width:64px}}
 .buka{display:none}
 
 /* Tentang: gerbang melengkung seperti pintu di logo. Di dalamnya sel saraf, dan cahayanya berangkat dari bintang. */
@@ -243,7 +245,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #17
 
 <section id="layanan">
 <div class="dalam">
-<h2>Enam layanan di NuroKids</h2>
+<h2>Delapan layanan di NuroKids</h2>
 <ul class="kartu">
 <li class="layanan laut" style="--muka: 78%">
 <img class="adegan" loading="lazy" src="gambar/sensori.webp" width="720" height="560" alt="">
@@ -286,6 +288,20 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #17
 <details class="buka" name="layanan"><summary aria-labelledby="layanan-6"><svg class="panah" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary></details>
 <p>Psikolog mendampingi anak dalam mengelola emosi dan perilakunya, sekaligus memeriksa keadaannya secara menyeluruh.</p>
 <a class="tanya" href="https://wa.me/628170217007?text=Halo%20NuroKids%2C%20saya%20ingin%20bertanya%20tentang%20psikologi%20untuk%20anak%20saya." target="_blank" rel="noopener">Tanya tentang psikologi<span class="bulat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8.500 7H17V15.500" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
+</li>
+<li class="layanan mint" style="--muka: 80%">
+<img class="adegan" loading="lazy" src="gambar/braingym.webp" width="720" height="560" alt="">
+<h3 id="layanan-7">Brain gym</h3>
+<details class="buka" name="layanan"><summary aria-labelledby="layanan-7"><svg class="panah" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary></details>
+<p>Melatih koordinasi tubuh anak lewat rangkaian gerakan sederhana yang dilakukan sambil bermain.</p>
+<a class="tanya" href="https://wa.me/628170217007?text=Halo%20NuroKids%2C%20saya%20ingin%20bertanya%20tentang%20brain%20gym%20untuk%20anak%20saya." target="_blank" rel="noopener">Tanya tentang brain gym<span class="bulat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8.500 7H17V15.500" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
+</li>
+<li class="layanan langit" style="--muka: 80%">
+<img class="adegan" loading="lazy" src="gambar/pedagogik.webp" width="720" height="560" alt="">
+<h3 id="layanan-8">Pedagogik</h3>
+<details class="buka" name="layanan"><summary aria-labelledby="layanan-8"><svg class="panah" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary></details>
+<p>Mendampingi anak yang kesulitan membaca, menulis, atau berhitung, dengan cara belajar yang disesuaikan untuk tiap anak.</p>
+<a class="tanya" href="https://wa.me/628170217007?text=Halo%20NuroKids%2C%20saya%20ingin%20bertanya%20tentang%20pedagogik%20untuk%20anak%20saya." target="_blank" rel="noopener">Tanya tentang pedagogik<span class="bulat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M8.500 7H17V15.500" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a>
 </li>
 <li class="arah"><a class="ke-tanda" href="#tanda"><span>Kenali tanda pada anak</span><img class="rindang b" loading="lazy" src="gambar/pohon2.webp" width="444" height="580" alt=""><img class="rindang" loading="lazy" src="gambar/pohon.webp" width="444" height="580" alt=""><img class="luncur" loading="lazy" src="gambar/perosotan.webp" width="596" height="552" alt=""><span class="bulat" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12H20M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a></li>
 </ul>
